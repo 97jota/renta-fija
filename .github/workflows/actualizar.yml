@@ -1,0 +1,39 @@
+name: Actualizar Flujos de Fondos
+
+on:
+  schedule:
+    # Corre todos los días a las 22:00 UTC (19:00 hora Argentina)
+    - cron: "0 22 * * *"
+  workflow_dispatch: # Te permite ejecutarlo a mano cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Ejecutar script de actualización
+        env:
+          DOCTA_CLIENT_ID: ${{ secrets.DOCTA_CLIENT_ID }}
+          DOCTA_CLIENT_SECRET: ${{ secrets.DOCTA_CLIENT_SECRET }}
+        run: python actualizar.py
+
+      - name: Guardar cambios en flujos.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add flujos.json
+          git diff --cached --quiet || git commit -m "Actualización automática de flujos.json"
+          git push
