@@ -9,26 +9,31 @@ MAX_REQUESTS_DIARIAS = 15
 DOCTA_CLIENT_ID = os.environ.get("DOCTA_CLIENT_ID")
 DOCTA_CLIENT_SECRET = os.environ.get("DOCTA_CLIENT_SECRET")
 
+BASE_URL_DOCTA = "https://api.doctacapital.com.ar/api/v1"
+
+
 def cargar_json():
     with open(ARCHIVO_JSON, "r", encoding="utf-8") as f:
         return json.load(f)
+
 
 def guardar_json(data):
     data["ultima_actualizacion"] = datetime.utcnow().strftime("%Y-%m-%d")
     with open(ARCHIVO_JSON, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
+
 def obtener_token_docta():
-    url = "https://auth.doctacapital.com.ar/oauth/token"
+    url = f"{BASE_URL_DOCTA}/auth/token"
     payload = {
+        "grant_type": "client_credentials",
         "client_id": DOCTA_CLIENT_ID,
         "client_secret": DOCTA_CLIENT_SECRET,
-        "audience": "https://api.doctacapital.com.ar",
-        "grant_type": "client_credentials",
     }
     resp = requests.post(url, json=payload, timeout=20)
     resp.raise_for_status()
     return resp.json()["access_token"]
+
 
 def descubrir_tickers_data912():
     """Consulta Data912 (gratis y sin límite) para detectar tickers activos."""
@@ -51,15 +56,17 @@ def descubrir_tickers_data912():
             print(f"Error consultando {url}: {e}")
     return encontrados
 
+
 def obtener_cashflow_docta(token, ticker):
-    """Consulta el flujo de fondos de un ticker en Docta."""
+    """Consulta el flujo de fondos proyectado en Docta (nominal_units=100 por defecto)."""
     headers = {"Authorization": f"Bearer {token}"}
-    url = f"https://api.doctacapital.com.ar/v1/bonds/{ticker}/cashflow"
+    url = f"{BASE_URL_DOCTA}/bonds/analytics/{ticker}/cashflow"
     r = requests.get(url, headers=headers, timeout=20)
     if r.status_code != 200:
-        print(f"  -> Sin datos en Docta para {ticker} (status {r.status_code})")
+        print(f"  -> Sin datos en Docta para {ticker} (status {r.status_code}: {r.text[:150]})")
         return None
     return r.json()
+
 
 def main():
     if not DOCTA_CLIENT_ID or not DOCTA_CLIENT_SECRET:
@@ -81,6 +88,7 @@ def main():
 
     print("2. Autenticando en Docta...")
     token = obtener_token_docta()
+    print("   Token obtenido correctamente.")
 
     # Respetamos estrictamente el límite diario del plan gratuito
     a_consultar = faltantes[:MAX_REQUESTS_DIARIAS]
@@ -93,11 +101,20 @@ def main():
             continue
 
         pagos = []
-        lista_pagos = cf if isinstance(cf, list) else cf.get("cashflow", cf.get("pagos", []))
+        lista_pagos = cf if isinstance(cf, list) else cf.get("data", [])
         for p in lista_pagos:
-            fecha = str(p.get("date") or p.get("fecha") or "")[:10]
-            renta = float(p.get("coupon") or p.get("renta") or 0)
-            amort = float(p.get("amortization") or p.get("amortizacion") or 0)
+            fecha = str(p.get("payment_date") or "")[:10]
+            # Usamos el valor ajustado si existe y no es nulo; si no, el valor nominal
+            renta = float(
+                p.get("adj_interest_amount")
+                if p.get("adj_interest_amount") is not None
+                else (p.get("interest_amount") or 0)
+            )
+            amort = float(
+                p.get("adj_capital")
+                if p.get("adj_capital") is not None
+                else (p.get("capital") or 0)
+            )
             if fecha:
                 pagos.append({
                     "fecha": fecha,
@@ -120,6 +137,7 @@ def main():
         print(f"Listo: se agregaron {agregados} nuevos activos a {ARCHIVO_JSON}.")
     else:
         print("No se agregaron nuevos activos en esta ejecución.")
+
 
 if __name__ == "__main__":
     main()
