@@ -1,0 +1,78 @@
+{
+  "ultima_actualizacion": "2026-12-17",
+  "bonos": {
+    "AL30": {
+      "nombre": "Bono Nación Argentina 2030 (Ley Arg)",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-09", "renta": 0.24, "amortizacion": 8.00 },
+        { "fecha": "2027-07-09", "renta": 0.21, "amortizacion": 8.00 },
+        { "fecha": "2028-01-09", "renta": 0.31, "amortizacion": 8.00 },
+        { "fecha": "2028-07-09", "renta": 0.26, "amortizacion": 8.00 },
+        { "fecha": "2029-01-09", "renta": 0.21, "amortizacion": 8.00 },
+        { "fecha": "2029-07-09", "renta": 0.16, "amortizacion": 8.00 },
+        { "fecha": "2030-01-09", "renta": 0.11, "amortizacion": 8.00 },
+        { "fecha": "2030-07-09", "renta": 0.06, "amortizacion": 8.00 }
+      ]
+    },
+    "GD30": {
+      "nombre": "Bono Global Argentina 2030 (Ley NY)",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-09", "renta": 0.24, "amortizacion": 8.00 },
+        { "fecha": "2027-07-09", "renta": 0.21, "amortizacion": 8.00 },
+        { "fecha": "2028-01-09", "renta": 0.31, "amortizacion": 8.00 },
+        { "fecha": "2028-07-09", "renta": 0.26, "amortizacion": 8.00 },
+        { "fecha": "2029-01-09", "renta": 0.21, "amortizacion": 8.00 },
+        { "fecha": "2029-07-09", "renta": 0.16, "amortizacion": 8.00 },
+        { "fecha": "2030-01-09", "renta": 0.11, "amortizacion": 8.00 },
+        { "fecha": "2030-07-09", "renta": 0.06, "amortizacion": 8.00 }
+      ]
+    },
+    "AL29": {
+      "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-09", "renta": 0.30, "amortizacion": 10.00 },
+        { "fecha": "2027-07-09", "renta": 0.25, "amortizacion": 10.00 },
+        { "fecha": "2028-01-09", "renta": 0.20, "amortizacion": 10.00 },
+        { "fecha": "2028-07-09", "renta": 0.15, "amortizacion": 10.00 },
+        { "fecha": "2029-01-09", "renta": 0.10, "amortizacion": 10.00 },
+        { "fecha": "2029-07-09", "renta": 0.05, "amortizacion": 10.00 }
+      ]
+    },
+    "AO29": {
+      "nombre": "Bono 2029 (AO29 - datos de muestra)",
+      "tipo": "Bono",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-04-30", "renta": 2.50, "amortizacion": 0.00 },
+        { "fecha": "2027-10-30", "renta": 2.50, "amortizacion": 0.00 },
+        { "fecha": "2028-04-30", "renta": 2.50, "amortizacion": 0.00 },
+        { "fecha": "2028-10-30", "renta": 2.50, "amortizacion": 0.00 },
+        { "fecha": "2029-04-30", "renta": 2.50, "amortizacion": 50.00 },
+        { "fecha": "2029-10-30", "renta": 1.25, "amortizacion": 50.00 }
+      ]
+    },
+    "AN29": {
+      "nombre": "Bono 2029 (AN29 - datos de muestra)",
+      "tipo": "Bono",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-05-15", "renta": 3.00, "amortizacion": 0.00 },
+        { "fecha": "2027-11-15", "renta": 3.00, "amortizacion": 0.00 },
+        { "fecha": "2028-05-15", "renta": 3.00, "amortizacion": 0.00 },
+        { "fecha": "2028-11-15", "renta": 3.00, "amortizacion": 0.00 },
+        { "fecha": "2029-05-15", "renta": 3.00, "amortizacion": 100.00 }
+      ]
+    }
+  }
+}
