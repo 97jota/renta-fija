@@ -292,6 +292,191 @@
         { "fecha": "2029-05-30", "renta": 3.25, "amortizacion": 0.00 },
         { "fecha": "2029-11-30", "renta": 3.25, "amortizacion": 100.00 }
       ]
+    },
+        "BYZ1O": {
+      "nombre": "Banco Galicia. Clase XXXIII. Serie 1. Tasa fija 3.25%. USD. Vto. 08-2027.",
+      "tipo": "Obligación Negociable",
+      "ley": "ARG",
+      "moneda": "USD",
+      "fecha_vencimiento": "2027-08-02",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-30", "renta": 1.64, "amortizacion": 0.00 },
+        { "fecha": "2027-08-02", "renta": 1.64, "amortizacion": 100.00 }
+      ]
+    },
+    "MGCRO": {
+      "nombre": "ON Pampa Energía Clase 26 V. 14/11/2037 - USD 7,75%",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2037-11-14",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2027-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2028-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2028-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2029-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2029-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2030-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2030-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2031-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2031-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2032-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2032-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2033-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2033-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2034-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2034-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2035-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2035-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2036-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2036-11-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2037-05-14", "renta": 3.88, "amortizacion": 0.00 },
+        { "fecha": "2037-11-14", "renta": 3.88, "amortizacion": 100.00 }
+      ]
+    },
+    "MGCTO": {
+      "nombre": "Pampa Energía. Clase XXVII. Tasa fija 5.49%. USD. Vto. 04-2029.",
+      "tipo": "Obligación Negociable",
+      "ley": "ARG",
+      "moneda": "USD",
+      "fecha_vencimiento": "2029-04-01",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-04-01", "renta": 2.74, "amortizacion": 0.00 },
+        { "fecha": "2027-10-01", "renta": 2.75, "amortizacion": 0.00 },
+        { "fecha": "2028-04-01", "renta": 2.75, "amortizacion": 0.00 },
+        { "fecha": "2028-10-01", "renta": 2.75, "amortizacion": 0.00 },
+        { "fecha": "2029-04-01", "renta": 2.74, "amortizacion": 100.00 }
+      ]
+    },
+    "PN35O": {
+      "nombre": "ON Pan American - USD 7% - Vto 27/09/2029",
+      "tipo": "Obligación Negociable",
+      "ley": "ARG",
+      "moneda": "USD",
+      "fecha_vencimiento": "2029-09-27",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-03-27", "renta": 3.47, "amortizacion": 0.00 },
+        { "fecha": "2027-09-27", "renta": 3.53, "amortizacion": 0.00 },
+        { "fecha": "2028-03-27", "renta": 3.49, "amortizacion": 0.00 },
+        { "fecha": "2028-09-27", "renta": 3.53, "amortizacion": 0.00 },
+        { "fecha": "2029-03-27", "renta": 3.47, "amortizacion": 0.00 },
+        { "fecha": "2029-09-27", "renta": 3.53, "amortizacion": 100.00 }
+      ]
+    },
+    "TLCTO": {
+      "nombre": "ON Telecom CL 27 - USD 8.625% - Vto 20/01/2036",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2036-01-20",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2027-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2031-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2031-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2032-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2032-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2033-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2033-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2034-01-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2034-07-20", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2035-01-20", "renta": 4.25, "amortizacion": 50.00 },
+        { "fecha": "2035-07-20", "renta": 2.12, "amortizacion": 0.00 },
+        { "fecha": "2036-01-20", "renta": 2.12, "amortizacion": 50.00 }
+      ]
+    },
+    "TSC3O": {
+      "nombre": "ON Transp. Gas del Sur - USD 8.5% - Vto 24/07/2031",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2031-07-24",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2027-07-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-01-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-07-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-01-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-07-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-01-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-07-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2031-01-24", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2031-07-24", "renta": 4.25, "amortizacion": 100.00 }
+      ]
+    },
+    "TTCDO": {
+      "nombre": "Tecpetrol. Clase XII. Tasa fija 7.625%. USD. Vto. 11-2030.",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2030-11-03",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-05-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2027-11-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2028-05-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2028-11-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2029-05-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2029-11-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2030-05-03", "renta": 3.81, "amortizacion": 0.00 },
+        { "fecha": "2030-11-03", "renta": 3.81, "amortizacion": 100.00 }
+      ]
+    },
+    "VSCVO": {
+      "nombre": "Vista Energy A REGS 8,5% V. 10/06/2033",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2033-06-10",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-06-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2027-12-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-06-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2028-12-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-06-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2029-12-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-06-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2030-12-10", "renta": 4.25, "amortizacion": 0.00 },
+        { "fecha": "2031-06-10", "renta": 4.25, "amortizacion": 33.00 },
+        { "fecha": "2031-12-10", "renta": 2.85, "amortizacion": 0.00 },
+        { "fecha": "2032-06-10", "renta": 2.85, "amortizacion": 33.00 },
+        { "fecha": "2032-12-10", "renta": 1.45, "amortizacion": 0.00 },
+        { "fecha": "2033-06-10", "renta": 1.45, "amortizacion": 34.00 }
+      ]
+    },
+    "YMCXO": {
+      "nombre": "ON YPF Clase XXXI - USD 8,75% - Vto. 11/09/2031",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2031-09-11",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-03-11", "renta": 4.38, "amortizacion": 0.00 },
+        { "fecha": "2027-09-11", "renta": 4.38, "amortizacion": 0.00 },
+        { "fecha": "2028-03-11", "renta": 4.38, "amortizacion": 0.00 },
+        { "fecha": "2028-09-11", "renta": 4.38, "amortizacion": 0.00 },
+        { "fecha": "2029-03-11", "renta": 4.38, "amortizacion": 0.00 },
+        { "fecha": "2029-09-11", "renta": 4.38, "amortizacion": 20.00 },
+        { "fecha": "2030-03-11", "renta": 3.50, "amortizacion": 0.00 },
+        { "fecha": "2030-09-11", "renta": 3.50, "amortizacion": 20.00 },
+        { "fecha": "2031-03-11", "renta": 2.62, "amortizacion": 0.00 },
+        { "fecha": "2031-09-11", "renta": 2.62, "amortizacion": 60.00 }
+      ]
     }
   }
 }
