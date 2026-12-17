@@ -2506,6 +2506,81 @@
           "amortizacion": 100.0
         }
       ]
+    },
+        "DNCAO": {
+      "nombre": "ON EDENOR 9.5 28/04/2033",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "USD",
+      "fecha_vencimiento": "2033-04-28",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-04-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-04-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-10-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-04-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-10-28",
+          "renta": 4.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-04-28",
+          "renta": 4.75,
+          "amortizacion": 33.33
+        },
+        {
+          "fecha": "2031-10-28",
+          "renta": 3.17,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-04-28",
+          "renta": 3.17,
+          "amortizacion": 33.33
+        },
+        {
+          "fecha": "2032-10-28",
+          "renta": 1.58,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-04-28",
+          "renta": 1.58,
+          "amortizacion": 33.34
+        }
+      ]
     }
   }
 }
