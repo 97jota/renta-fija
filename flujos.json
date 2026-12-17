@@ -477,6 +477,94 @@
         { "fecha": "2031-03-11", "renta": 2.62, "amortizacion": 0.00 },
         { "fecha": "2031-09-11", "renta": 2.62, "amortizacion": 60.00 }
       ]
+    },
+        "T15E7": {
+      "nombre": "BONO TESORO NAC CAP V.15/01/27 $ CG",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-01-15",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-15", "renta": 61.10, "amortizacion": 100.00 }
+      ]
+    },
+    "S29E7": {
+      "nombre": "LECAP. TEM 2.25%. ARS. Vto. 01-2027.",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-01-29",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-01-29", "renta": 11.68, "amortizacion": 100.00 }
+      ]
+    },
+    "S16F7": {
+      "nombre": "LECAP TEM 2.20%. ARS. Vto. 02-2027.",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-02-16",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-02-16", "renta": 5.67, "amortizacion": 100.00 }
+      ]
+    },
+    "S16A7": {
+      "nombre": "LECAP. TEM 2.36%. ARS. Vto. 04-2027.",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-04-16",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-04-16", "renta": 9.86, "amortizacion": 100.00 }
+      ]
+    },
+    "T30A7": {
+      "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 30/04/27 $",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-04-30",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-04-30", "renta": 57.34, "amortizacion": 100.00 }
+      ]
+    },
+    "T31Y7": {
+      "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 31/05/27 $",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-05-31",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-05-31", "renta": 51.44, "amortizacion": 100.00 }
+      ]
+    },
+    "T30J7": {
+      "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 30/06/27 $",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-06-30",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-06-30", "renta": 56.04, "amortizacion": 100.00 }
+      ]
+    },
+    "S16L7": {
+      "nombre": "LECAP. TEM 2.50%. ARS. Vto. 07-2027.",
+      "tipo": "Letra",
+      "ley": "ARG",
+      "moneda": "ARS",
+      "fecha_vencimiento": "2027-07-16",
+      "base_nominales": 100,
+      "pagos": [
+        { "fecha": "2027-07-16", "renta": 20.44, "amortizacion": 100.00 }
+      ]
     }
   }
 }
