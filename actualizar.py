@@ -1,10 +1,12 @@
 import json
 import os
+import time
 import requests
 from datetime import datetime
 
 ARCHIVO_JSON = "flujos.json"
 MAX_REQUESTS_DIARIAS = 15
+PAUSA_SEGUNDOS = 7
 
 DOCTA_CLIENT_ID = os.environ.get("DOCTA_CLIENT_ID")
 DOCTA_CLIENT_SECRET = os.environ.get("DOCTA_CLIENT_SECRET")
@@ -62,10 +64,10 @@ def obtener_cashflow_docta(token, ticker):
     headers = {"Authorization": f"Bearer {token}"}
     url = f"{BASE_URL_DOCTA}/bonds/analytics/{ticker}/cashflow"
     r = requests.get(url, headers=headers, timeout=20)
-    if r.status_code != 200:
-        print(f"  -> Sin datos en Docta para {ticker} (status {r.status_code}: {r.text[:150]})")
-        return None
-    return r.json()
+    if r.status_code == 200:
+        return r.json(), 200
+    print(f"  -> Sin datos en Docta para {ticker} (status {r.status_code}: {r.text[:150]})")
+    return None, r.status_code
 
 
 def main():
@@ -75,11 +77,17 @@ def main():
 
     db = cargar_json()
     bonos_actuales = db.setdefault("bonos", {})
+    ignorados = db.setdefault("ignorados", [])
+    ignorados_set = set(ignorados)
 
     print("1. Buscando tickers activos en Data912...")
     tickers_mercado = descubrir_tickers_data912()
-    faltantes = [t for t in tickers_mercado if t not in bonos_actuales]
+    faltantes = [
+        t for t in tickers_mercado
+        if t not in bonos_actuales and t not in ignorados_set
+    ]
     print(f"   Tickers actuales en JSON: {len(bonos_actuales)}")
+    print(f"   Tickers ignorados (404 previos): {len(ignorados)}")
     print(f"   Tickers nuevos detectados: {len(faltantes)}")
 
     if not faltantes:
@@ -90,13 +98,27 @@ def main():
     token = obtener_token_docta()
     print("   Token obtenido correctamente.")
 
-    # Respetamos estrictamente el límite diario del plan gratuito
     a_consultar = faltantes[:MAX_REQUESTS_DIARIAS]
     agregados = 0
+    nuevos_ignorados = 0
 
-    for ticker in a_consultar:
-        print(f"Consultando {ticker} en Docta...")
-        cf = obtener_cashflow_docta(token, ticker)
+    for i, ticker in enumerate(a_consultar):
+        if i > 0:
+            time.sleep(PAUSA_SEGUNDOS)
+
+        print(f"Consultando {ticker} en Docta ({i + 1}/{len(a_consultar)})...")
+        cf, status = obtener_cashflow_docta(token, ticker)
+
+        if status == 429:
+            print("Límite de Docta alcanzado (429). Se detiene la ejecución por hoy.")
+            break
+
+        if status == 404:
+            ignorados.append(ticker)
+            ignorados_set.add(ticker)
+            nuevos_ignorados += 1
+            continue
+
         if not cf:
             continue
 
@@ -132,11 +154,15 @@ def main():
             }
             agregados += 1
 
-    if agregados > 0:
+    if agregados > 0 or nuevos_ignorados > 0:
+        db["ignorados"] = sorted(ignorados_set)
         guardar_json(db)
-        print(f"Listo: se agregaron {agregados} nuevos activos a {ARCHIVO_JSON}.")
+        print(
+            f"Listo: se agregaron {agregados} nuevos activos "
+            f"y se ignoraron {nuevos_ignorados} tickers (404) en {ARCHIVO_JSON}."
+        )
     else:
-        print("No se agregaron nuevos activos en esta ejecución.")
+        print("No hubo cambios para guardar en esta ejecución.")
 
 
 if __name__ == "__main__":
