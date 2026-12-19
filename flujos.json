@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-19",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -3965,10 +3965,1943 @@
           "amortizacion": 3846.7313
         }
       ]
+    },
+    "ERF25": {
+      "nombre": "ERF25",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2017-08-08",
+          "renta": 4.375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-02-08",
+          "renta": 4.375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-08-08",
+          "renta": 4.375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-02-08",
+          "renta": 4.375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-08-08",
+          "renta": 4.375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-02-10",
+          "renta": 4.4236,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-08-10",
+          "renta": 0.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-02-08",
+          "renta": 0.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-08-09",
+          "renta": 2.5139,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-02-08",
+          "renta": 2.4861,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-08-08",
+          "renta": 2.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-02-08",
+          "renta": 2.875,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2023-08-08",
+          "renta": 3.8475,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2024-02-08",
+          "renta": 3.7125,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2024-08-08",
+          "renta": 3.3413,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2025-02-10",
+          "renta": 3.003,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2025-08-08",
+          "renta": 2.5699,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2026-02-09",
+          "renta": 2.2399,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2026-08-10",
+          "renta": 1.8666,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2027-02-08",
+          "renta": 1.4685,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2027-08-09",
+          "renta": 1.1199,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2028-02-08",
+          "renta": 0.7384,
+          "amortizacion": 9.0
+        },
+        {
+          "fecha": "2028-08-08",
+          "renta": 0.3713,
+          "amortizacion": 9.0
+        }
+      ]
+    },
+    "ERM33": {
+      "nombre": "ERM33",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-09-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-06",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-06",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-05",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-03-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-09-04",
+          "renta": 4.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-03-04",
+          "renta": 4.775,
+          "amortizacion": 33.33
+        },
+        {
+          "fecha": "2031-09-04",
+          "renta": 3.1835,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-03-04",
+          "renta": 3.1835,
+          "amortizacion": 33.33
+        },
+        {
+          "fecha": "2032-09-06",
+          "renta": 1.592,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-03-04",
+          "renta": 1.592,
+          "amortizacion": 33.34
+        }
+      ]
+    },
+    "GD46": {
+      "nombre": "GD46",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2021-07-12",
+          "renta": 0.1112,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-01-10",
+          "renta": 0.5587,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-07-11",
+          "renta": 0.5681,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-01-09",
+          "renta": 0.7417,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-07-10",
+          "renta": 0.7542,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-01-09",
+          "renta": 1.8049,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-07-10",
+          "renta": 1.8251,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-01-09",
+          "renta": 2.0535,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2025-07-10",
+          "renta": 2.0293,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2026-01-09",
+          "renta": 1.9602,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2026-07-10",
+          "renta": 1.9349,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2027-01-11",
+          "renta": 1.8877,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2027-07-12",
+          "renta": 1.8405,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2028-01-10",
+          "renta": 1.8704,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2028-07-10",
+          "renta": 1.8416,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2029-01-09",
+          "renta": 2.0341,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2029-07-10",
+          "renta": 1.9997,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2030-01-09",
+          "renta": 1.9211,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2030-07-10",
+          "renta": 1.8854,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2031-01-09",
+          "renta": 1.8081,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2031-07-09",
+          "renta": 1.7614,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2032-01-09",
+          "renta": 1.7046,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2032-07-09",
+          "renta": 1.6477,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2033-01-10",
+          "renta": 1.5998,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2033-07-11",
+          "renta": 1.5426,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2034-01-09",
+          "renta": 1.4609,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2034-07-10",
+          "renta": 1.4284,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2035-01-09",
+          "renta": 1.3561,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2035-07-09",
+          "renta": 1.3068,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2036-01-09",
+          "renta": 1.25,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2036-07-09",
+          "renta": 1.1932,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2037-01-09",
+          "renta": 1.1364,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2037-07-09",
+          "renta": 1.0796,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2038-01-11",
+          "renta": 1.0341,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2038-07-09",
+          "renta": 0.9552,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2039-01-10",
+          "renta": 0.9142,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2039-07-11",
+          "renta": 0.857,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2040-01-09",
+          "renta": 0.7866,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2040-07-09",
+          "renta": 0.7387,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2041-01-09",
+          "renta": 0.6818,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2041-07-09",
+          "renta": 0.625,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2042-01-09",
+          "renta": 0.5682,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2042-07-09",
+          "renta": 0.5114,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2043-01-09",
+          "renta": 0.4546,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2043-07-09",
+          "renta": 0.3978,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2044-01-11",
+          "renta": 0.3447,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2044-07-11",
+          "renta": 0.2841,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2045-01-09",
+          "renta": 0.2248,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2045-07-10",
+          "renta": 0.1714,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2046-01-09",
+          "renta": 0.113,
+          "amortizacion": 2.2727
+        },
+        {
+          "fecha": "2046-07-09",
+          "renta": 0.0568,
+          "amortizacion": 2.2727
+        }
+      ]
+    },
+    "NDG34": {
+      "nombre": "NDG34",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-02-25",
+          "renta": 4.1854,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-25",
+          "renta": 3.675,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-25",
+          "renta": 3.675,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-25",
+          "renta": 3.675,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-02-26",
+          "renta": 3.6954,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-08-27",
+          "renta": 3.6954,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-02-25",
+          "renta": 3.6342,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-08-26",
+          "renta": 3.6954,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-02-25",
+          "renta": 3.6546,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-08-25",
+          "renta": 3.675,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-02-25",
+          "renta": 3.675,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-08-25",
+          "renta": 3.675,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2033-02-25",
+          "renta": 2.4623,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-08-25",
+          "renta": 2.4623,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2034-02-27",
+          "renta": 1.2634,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-08-25",
+          "renta": 1.2356,
+          "amortizacion": 34.0
+        }
+      ]
+    },
+    "NDT25": {
+      "nombre": "NDT25",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2017-10-27",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-04-27",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-10-29",
+          "renta": 3.7917,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-04-29",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-10-28",
+          "renta": 3.7292,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-04-27",
+          "renta": 3.7292,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-11-27",
+          "renta": 1.4583,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-04-27",
+          "renta": 1.0417,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-10-27",
+          "renta": 1.25,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-04-27",
+          "renta": 2.3125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-10-27",
+          "renta": 2.3125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-04-27",
+          "renta": 3.3125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-10-27",
+          "renta": 3.3125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-04-29",
+          "renta": 3.4125,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2024-10-28",
+          "renta": 3.0981,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2025-04-28",
+          "renta": 2.9087,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2025-10-27",
+          "renta": 2.6295,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2026-04-27",
+          "renta": 2.3798,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2026-10-27",
+          "renta": 2.1154,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2027-04-27",
+          "renta": 1.851,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2027-10-27",
+          "renta": 1.5865,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2028-04-27",
+          "renta": 1.3221,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2028-10-27",
+          "renta": 1.0577,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2029-04-27",
+          "renta": 0.7933,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2029-10-29",
+          "renta": 0.5347,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2030-04-29",
+          "renta": 0.2644,
+          "amortizacion": 7.6923
+        }
+      ]
+    },
+    "PAP0": {
+      "nombre": "PAP0",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2010-09-30",
+          "renta": 14.0298,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2011-03-31",
+          "renta": 1.0841,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2011-09-30",
+          "renta": 1.1426,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2012-03-31",
+          "renta": 1.197,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2012-09-30",
+          "renta": 1.2552,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2013-03-31",
+          "renta": 1.32,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2013-09-30",
+          "renta": 1.3889,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2014-03-31",
+          "renta": 1.5113,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2014-09-30",
+          "renta": 1.7034,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2015-03-31",
+          "renta": 1.8154,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2015-09-30",
+          "renta": 1.9553,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2016-03-31",
+          "renta": 2.2192,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2016-09-30",
+          "renta": 2.6583,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2017-03-31",
+          "renta": 2.8584,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2017-09-30",
+          "renta": 3.2284,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-03-31",
+          "renta": 3.584,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-09-30",
+          "renta": 4.243,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-03-31",
+          "renta": 5.3678,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-09-30",
+          "renta": 9.8223,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-03-31",
+          "renta": 12.3291,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-09-30",
+          "renta": 13.972,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-03-31",
+          "renta": 17.0018,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-09-30",
+          "renta": 21.2092,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-03-31",
+          "renta": 25.6196,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-09-30",
+          "renta": 36.2862,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-03-31",
+          "renta": 50.9334,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-09-30",
+          "renta": 78.1671,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-03-31",
+          "renta": 179.7881,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-09-30",
+          "renta": 280.7971,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-03-31",
+          "renta": 331.7261,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-09-30",
+          "renta": 383.1555,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-03-31",
+          "renta": 438.5752,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-09-30",
+          "renta": 512.7002,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-31",
+          "renta": 535.0637,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-31",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-30",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-31",
+          "renta": 749.6937,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-30",
+          "renta": 753.8129,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2030-03-31",
+          "renta": 712.209,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2030-09-30",
+          "renta": 678.4316,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2031-03-31",
+          "renta": 637.2397,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2031-09-30",
+          "renta": 603.0503,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2032-03-31",
+          "renta": 565.3597,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2032-09-30",
+          "renta": 527.6691,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2033-03-31",
+          "renta": 487.3009,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2033-09-30",
+          "renta": 452.2878,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2034-03-31",
+          "renta": 412.3316,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2034-09-30",
+          "renta": 376.9065,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2035-03-31",
+          "renta": 337.3622,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2035-09-30",
+          "renta": 301.5252,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2036-03-31",
+          "renta": 263.8345,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2036-09-30",
+          "renta": 226.1439,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2037-03-31",
+          "renta": 187.4234,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2037-09-30",
+          "renta": 150.7626,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-03-31",
+          "renta": 112.4541,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-09-30",
+          "renta": 75.3813,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-12-31",
+          "renta": 18.9483,
+          "amortizacion": 3031.2634
+        }
+      ]
+    },
+    "PARP": {
+      "nombre": "PARP",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2004-03-31",
+          "renta": 0.1584,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2004-09-30",
+          "renta": 0.3294,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2005-03-31",
+          "renta": 0.3404,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2005-09-30",
+          "renta": 0.3611,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2006-03-31",
+          "renta": 0.381,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2006-09-30",
+          "renta": 0.3996,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2007-03-31",
+          "renta": 0.4179,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2007-09-30",
+          "renta": 0.4341,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2008-03-31",
+          "renta": 0.4547,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2008-09-30",
+          "renta": 0.4734,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2009-03-31",
+          "renta": 0.9051,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2009-09-30",
+          "renta": 0.9369,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2010-03-31",
+          "renta": 0.9821,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2010-09-30",
+          "renta": 1.0416,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2011-03-31",
+          "renta": 1.0841,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2011-09-30",
+          "renta": 1.1426,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2012-03-31",
+          "renta": 1.197,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2012-09-30",
+          "renta": 1.2552,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2013-03-31",
+          "renta": 1.32,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2013-09-30",
+          "renta": 1.3889,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2014-03-31",
+          "renta": 1.5113,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2014-09-30",
+          "renta": 1.7034,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2015-03-31",
+          "renta": 1.8154,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2015-09-30",
+          "renta": 1.9553,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2016-03-31",
+          "renta": 2.2192,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2016-09-30",
+          "renta": 2.6583,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2017-03-31",
+          "renta": 2.8584,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2017-09-30",
+          "renta": 3.2284,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-03-31",
+          "renta": 3.584,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2018-09-30",
+          "renta": 4.243,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-03-31",
+          "renta": 5.3678,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2019-09-30",
+          "renta": 9.8223,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-03-31",
+          "renta": 12.3291,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2020-09-30",
+          "renta": 13.972,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-03-31",
+          "renta": 17.0018,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-09-30",
+          "renta": 21.2092,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-03-31",
+          "renta": 25.6196,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-09-30",
+          "renta": 36.2862,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-03-31",
+          "renta": 50.9334,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-09-30",
+          "renta": 78.1671,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-03-31",
+          "renta": 179.7881,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-09-30",
+          "renta": 280.7971,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-03-31",
+          "renta": 331.7261,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-09-30",
+          "renta": 383.1555,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-03-31",
+          "renta": 438.5752,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-09-30",
+          "renta": 512.7002,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-31",
+          "renta": 535.0637,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-31",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-30",
+          "renta": 538.0036,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-31",
+          "renta": 749.6937,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-30",
+          "renta": 753.8129,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2030-03-31",
+          "renta": 712.209,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2030-09-30",
+          "renta": 678.4316,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2031-03-31",
+          "renta": 637.2397,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2031-09-30",
+          "renta": 603.0503,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2032-03-31",
+          "renta": 565.3597,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2032-09-30",
+          "renta": 527.6691,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2033-03-31",
+          "renta": 487.3009,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2033-09-30",
+          "renta": 452.2878,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2034-03-31",
+          "renta": 412.3316,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2034-09-30",
+          "renta": 376.9065,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2035-03-31",
+          "renta": 337.3622,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2035-09-30",
+          "renta": 301.5252,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2036-03-31",
+          "renta": 263.8345,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2036-09-30",
+          "renta": 226.1439,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2037-03-31",
+          "renta": 187.4234,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2037-09-30",
+          "renta": 150.7626,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-03-31",
+          "renta": 112.4541,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-09-30",
+          "renta": 75.3813,
+          "amortizacion": 3031.2634
+        },
+        {
+          "fecha": "2038-12-31",
+          "renta": 18.9483,
+          "amortizacion": 3031.2634
+        }
+      ]
+    },
+    "PBA27": {
+      "nombre": "PBA27",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-07-30",
+          "renta": 7.3434,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-30",
+          "renta": 7.7893,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-02-01",
+          "renta": 7.9769,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-30",
+          "renta": 7.9767,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "PBA28": {
+      "nombre": "PBA28",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-10-30",
+          "renta": 5.1547,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-30",
+          "renta": 5.3185,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-01",
+          "renta": 5.3185,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-28",
+          "renta": 5.2594,
+          "amortizacion": 118.1885
+        }
+      ]
+    },
+    "PBM27": {
+      "nombre": "PBM27",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-03-18",
+          "renta": 9.4572,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-06-18",
+          "renta": 7.5421,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-09-18",
+          "renta": 7.2148,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-18",
+          "renta": 7.3491,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-18",
+          "renta": 7.6031,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "PMA28": {
+      "nombre": "PMA28",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-07-13",
+          "renta": 2.1756,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-13",
+          "renta": 2.3119,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-11",
+          "renta": 2.4389,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-12",
+          "renta": 2.4097,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-12",
+          "renta": 2.4097,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-11",
+          "renta": 2.4097,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-10",
+          "renta": 2.4097,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-10",
+          "renta": 2.4097,
+          "amortizacion": 120.634
+        }
+      ]
+    },
+    "PMM29": {
+      "nombre": "PMM29",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2021-09-20",
+          "renta": 3.6743,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-03-21",
+          "renta": 2.1368,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-09-19",
+          "renta": 2.1014,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-03-20",
+          "renta": 2.1368,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2023-09-19",
+          "renta": 2.6391,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2024-03-19",
+          "renta": 2.4327,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2024-09-19",
+          "renta": 2.2115,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2025-03-19",
+          "renta": 1.9904,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2025-09-19",
+          "renta": 1.7692,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2026-03-19",
+          "renta": 1.5481,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2026-09-21",
+          "renta": 1.3417,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2027-03-19",
+          "renta": 1.0935,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2027-09-20",
+          "renta": 0.8895,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2028-03-20",
+          "renta": 0.6635,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2028-09-19",
+          "renta": 0.4399,
+          "amortizacion": 7.6923
+        },
+        {
+          "fecha": "2029-03-19",
+          "renta": 0.2212,
+          "amortizacion": 7.6923
+        }
+      ]
+    },
+    "PR17": {
+      "nombre": "PR17",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2022-08-02",
+          "renta": 11.9241,
+          "amortizacion": 111.9241
+        },
+        {
+          "fecha": "2022-11-02",
+          "renta": 17.6848,
+          "amortizacion": 129.6089
+        },
+        {
+          "fecha": "2023-02-02",
+          "renta": 22.6201,
+          "amortizacion": 152.229
+        },
+        {
+          "fecha": "2023-05-02",
+          "renta": 26.224,
+          "amortizacion": 178.4529
+        },
+        {
+          "fecha": "2023-08-02",
+          "renta": 40.0638,
+          "amortizacion": 218.5167
+        },
+        {
+          "fecha": "2023-11-02",
+          "renta": 59.5598,
+          "amortizacion": 278.0765
+        },
+        {
+          "fecha": "2024-02-02",
+          "renta": 85.6298,
+          "amortizacion": 363.7063
+        },
+        {
+          "fecha": "2024-05-02",
+          "renta": 83.6933,
+          "amortizacion": 447.3996
+        },
+        {
+          "fecha": "2024-08-02",
+          "renta": 43.5101,
+          "amortizacion": 490.9097
+        },
+        {
+          "fecha": "2024-11-04",
+          "renta": 49.5576,
+          "amortizacion": 540.4673
+        },
+        {
+          "fecha": "2025-02-03",
+          "renta": 47.0645,
+          "amortizacion": 587.5318
+        },
+        {
+          "fecha": "2025-05-05",
+          "renta": 43.8305,
+          "amortizacion": 631.3623
+        },
+        {
+          "fecha": "2025-08-04",
+          "renta": 51.1264,
+          "amortizacion": 682.4887
+        },
+        {
+          "fecha": "2025-11-03",
+          "renta": 78.4756,
+          "amortizacion": 760.9642
+        },
+        {
+          "fecha": "2026-02-02",
+          "renta": 60.6327,
+          "amortizacion": 821.5969
+        },
+        {
+          "fecha": "2026-05-04",
+          "renta": 58.8037,
+          "amortizacion": 764.0851
+        },
+        {
+          "fecha": "2026-08-03",
+          "renta": 40.1412,
+          "amortizacion": 706.5733
+        },
+        {
+          "fecha": "2026-11-02",
+          "renta": 39.4938,
+          "amortizacion": 649.0616
+        },
+        {
+          "fecha": "2027-02-02",
+          "renta": 37.5413,
+          "amortizacion": 591.5498
+        },
+        {
+          "fecha": "2027-05-03",
+          "renta": 34.2045,
+          "amortizacion": 534.038
+        },
+        {
+          "fecha": "2027-08-02",
+          "renta": 31.2222,
+          "amortizacion": 476.5262
+        },
+        {
+          "fecha": "2027-11-02",
+          "renta": 28.166,
+          "amortizacion": 419.0144
+        },
+        {
+          "fecha": "2028-02-02",
+          "renta": 24.7666,
+          "amortizacion": 361.5026
+        },
+        {
+          "fecha": "2028-05-02",
+          "renta": 20.9028,
+          "amortizacion": 303.9909
+        },
+        {
+          "fecha": "2028-08-02",
+          "renta": 17.9679,
+          "amortizacion": 246.4791
+        },
+        {
+          "fecha": "2028-11-02",
+          "renta": 14.5686,
+          "amortizacion": 172.5354
+        },
+        {
+          "fecha": "2029-02-02",
+          "renta": 10.198,
+          "amortizacion": 98.5916
+        },
+        {
+          "fecha": "2029-05-02",
+          "renta": 5.6374,
+          "amortizacion": -0.0
+        }
+      ]
+    },
+    "PUA36": {
+      "nombre": "PUA36",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-07-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-31",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-01",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-31",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-30",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-29",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-04-30",
+          "renta": 2.3625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-30",
+          "renta": 2.3625,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2029-10-29",
+          "renta": 2.2781,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2030-01-29",
+          "renta": 2.1938,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2030-04-29",
+          "renta": 2.1094,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2030-07-29",
+          "renta": 2.025,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2030-10-29",
+          "renta": 1.9406,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2031-01-29",
+          "renta": 1.8563,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2031-04-29",
+          "renta": 1.7719,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2031-07-29",
+          "renta": 1.6875,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2031-10-29",
+          "renta": 1.6031,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2032-01-29",
+          "renta": 1.5188,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2032-04-29",
+          "renta": 1.4344,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2032-07-29",
+          "renta": 1.35,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2032-10-29",
+          "renta": 1.2656,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2033-01-31",
+          "renta": 1.1813,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2033-04-29",
+          "renta": 1.0969,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2033-07-29",
+          "renta": 1.0125,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2033-10-31",
+          "renta": 0.9281,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2034-01-30",
+          "renta": 0.8438,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2034-05-01",
+          "renta": 0.7594,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2034-07-31",
+          "renta": 0.675,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2034-10-30",
+          "renta": 0.5906,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2035-01-29",
+          "renta": 0.5063,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2035-04-30",
+          "renta": 0.4219,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2035-07-30",
+          "renta": 0.3375,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2035-10-29",
+          "renta": 0.2531,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2036-01-29",
+          "renta": 0.1688,
+          "amortizacion": 3.5714
+        },
+        {
+          "fecha": "2036-04-29",
+          "renta": 0.0844,
+          "amortizacion": 3.5714
+        }
+      ]
     }
   },
   "ignorados": [
     "BC37E",
-    "CARP"
+    "CARP",
+    "LK01Q"
   ]
 }
