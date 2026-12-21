@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-20",
+  "ultima_actualizacion": "2026-12-21",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -6428,6 +6428,246 @@
           "fecha": "2031-12-01",
           "renta": 2.3827,
           "amortizacion": 188.0367
+        }
+      ]
+    },
+    "TXMD8": {
+      "nombre": "TXMD8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-12-15",
+          "renta": 0.0,
+          "amortizacion": 113.1109
+        }
+      ]
+    },
+    "TXMD9": {
+      "nombre": "TXMD9",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2029-12-14",
+          "renta": 0.0,
+          "amortizacion": 113.1109
+        }
+      ]
+    },
+    "TXMJ0": {
+      "nombre": "TXMJ0",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2030-06-28",
+          "renta": 0.0,
+          "amortizacion": 113.1109
+        }
+      ]
+    },
+    "TXMJ8": {
+      "nombre": "TXMJ8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-06-30",
+          "renta": 0.0,
+          "amortizacion": 116.3587
+        }
+      ]
+    },
+    "TXMJ9": {
+      "nombre": "TXMJ9",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2029-06-29",
+          "renta": 0.0,
+          "amortizacion": 118.1885
+        }
+      ]
+    },
+    "TY30P": {
+      "nombre": "TY30P",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-12-01",
+          "renta": 14.5042,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-06-01",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-11-30",
+          "renta": 14.6681,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-31",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-30",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-30",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-30",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-30",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-30",
+          "renta": 14.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-30",
+          "renta": 14.75,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "TZV27": {
+      "nombre": "TZV27",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-06-30",
+          "renta": 0.0,
+          "amortizacion": 162294.3
+        }
+      ]
+    },
+    "TZV28": {
+      "nombre": "TZV28",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-06-30",
+          "renta": 0.0,
+          "amortizacion": 162294.3
+        }
+      ]
+    },
+    "TZVD8": {
+      "nombre": "TZVD8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-12-15",
+          "renta": 0.0,
+          "amortizacion": 162294.3
+        }
+      ]
+    },
+    "TZX27": {
+      "nombre": "TZX27",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-06-30",
+          "renta": 0.0,
+          "amortizacion": 440.2142
+        }
+      ]
+    },
+    "TZX28": {
+      "nombre": "TZX28",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-06-30",
+          "renta": 0.0,
+          "amortizacion": 440.2142
+        }
+      ]
+    },
+    "TZXA7": {
+      "nombre": "TZXA7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-04-30",
+          "renta": 0.0,
+          "amortizacion": 135.3182
+        }
+      ]
+    },
+    "TZXD7": {
+      "nombre": "TZXD7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-12-15",
+          "renta": 0.0,
+          "amortizacion": 325.4545
+        }
+      ]
+    },
+    "TZXD8": {
+      "nombre": "TZXD8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-12-15",
+          "renta": 0.0,
+          "amortizacion": 111.4527
+        }
+      ]
+    },
+    "TZXM7": {
+      "nombre": "TZXM7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-03-31",
+          "renta": 0.0,
+          "amortizacion": 244.1443
         }
       ]
     }
