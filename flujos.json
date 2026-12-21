@@ -6671,6 +6671,50 @@
         }
       ]
     }
+      "IRCOO": {
+    "nombre": "ON IRSA CL23 U$S 23/10/2029",
+    "tipo": "Obligación Negociable",
+    "ley": "ARG",
+    "moneda": "USD",
+    "fecha_vencimiento": "2029-10-23",
+    "base_nominales": 100,
+    "pagos": [
+      {
+        "fecha": "2027-01-23",
+        "renta": 3.65,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2027-07-23",
+        "renta": 3.6,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-01-23",
+        "renta": 3.65,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-07-23",
+        "renta": 3.62,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-01-23",
+        "renta": 3.65,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-07-23",
+        "renta": 3.6,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-10-23",
+        "renta": 1.83,
+        "amortizacion": 100.0
+      }
+    ]
   },
   "ignorados": [
     "BC37E",
