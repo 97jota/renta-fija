@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-21",
+  "ultima_actualizacion": "2026-12-22",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -6658,7 +6658,7 @@
         }
       ]
     },
-        "TZXM7": {
+    "TZXM7": {
       "nombre": "TZXM7",
       "tipo": "Bono Soberano",
       "moneda": "USD",
@@ -6715,10 +6715,256 @@
           "amortizacion": 100.0
         }
       ]
+    },
+    "BCIUO": {
+      "nombre": "BCIUO",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-06-05",
+          "renta": 2.0708,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-09-07",
+          "renta": 2.206,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-09",
+          "renta": 2.3087,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-05",
+          "renta": 2.3117,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-07",
+          "renta": 2.3631,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-06",
+          "renta": 2.3631,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-06",
+          "renta": 2.3374,
+          "amortizacion": 62.5015
+        },
+        {
+          "fecha": "2028-03-06",
+          "renta": 1.1687,
+          "amortizacion": 62.5015
+        }
+      ]
+    },
+    "TZXM8": {
+      "nombre": "TZXM8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-03-31",
+          "renta": 0.0,
+          "amortizacion": 122.089
+        }
+      ]
+    },
+    "TZXM9": {
+      "nombre": "TZXM9",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2029-03-28",
+          "renta": 0.0,
+          "amortizacion": 121.7276
+        }
+      ]
+    },
+    "TZXO7": {
+      "nombre": "TZXO7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-10-29",
+          "renta": 0.0,
+          "amortizacion": 111.5335
+        }
+      ]
+    },
+    "TZXS7": {
+      "nombre": "TZXS7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-09-30",
+          "renta": 0.0,
+          "amortizacion": 122.2137
+        }
+      ]
+    },
+    "TZXS8": {
+      "nombre": "TZXS8",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2028-09-30",
+          "renta": 0.0,
+          "amortizacion": 122.2137
+        }
+      ]
+    },
+    "TZXY7": {
+      "nombre": "TZXY7",
+      "tipo": "Bono Soberano",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-31",
+          "renta": 0.0,
+          "amortizacion": 133.8191
+        }
+      ]
+    },
+    "BAS27": {
+      "nombre": "BAS27",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-12-10",
+          "renta": 7.6978,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-10",
+          "renta": 7.8859,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-10",
+          "renta": 8.091,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-03",
+          "renta": 7.4753,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BGS27": {
+      "nombre": "BGS27",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-12-28",
+          "renta": 7.7468,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-25",
+          "renta": 7.9392,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-24",
+          "renta": 8.1162,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-24",
+          "renta": 8.1162,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BUE27": {
+      "nombre": "BUE27",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-11",
+          "renta": 2.4059,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-09",
+          "renta": 2.3783,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-12",
+          "renta": 2.8626,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "D10Y7": {
+      "nombre": "D10Y7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-10",
+          "renta": 0.0,
+          "amortizacion": 162789.35
+        }
+      ]
+    },
+    "D12M7": {
+      "nombre": "D12M7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-12",
+          "renta": 0.0,
+          "amortizacion": 162789.35
+        }
+      ]
+    },
+    "D15E7": {
+      "nombre": "D15E7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-15",
+          "renta": 0.0,
+          "amortizacion": 162789.35
+        }
+      ]
     }
   },
   "ignorados": [
+    "BBA27",
     "BC37E",
+    "BLE27",
     "CARP",
     "LK01Q",
     "TVPA",
