@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-22",
+  "ultima_actualizacion": "2026-12-23",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -6959,6 +6959,402 @@
           "amortizacion": 162789.35
         }
       ]
+    },
+    "D29E7": {
+      "nombre": "D29E7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-29",
+          "renta": 0.0,
+          "amortizacion": 162770.7
+        }
+      ]
+    },
+    "D31M7": {
+      "nombre": "D31M7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-03-31",
+          "renta": 0.0,
+          "amortizacion": 162770.7
+        }
+      ]
+    },
+    "M10Y7": {
+      "nombre": "M10Y7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-10",
+          "renta": 13.4416,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "M30A7": {
+      "nombre": "M30A7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-04-30",
+          "renta": 11.9869,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "S26F7": {
+      "nombre": "S26F7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-02-26",
+          "renta": 8.3676,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "S31G7": {
+      "nombre": "S31G7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-08-31",
+          "renta": 24.487,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "X29E7": {
+      "nombre": "X29E7",
+      "tipo": "Letra",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-29",
+          "renta": 0.0,
+          "amortizacion": 110.7626
+        }
+      ]
+    },
+    "AEC3O": {
+      "nombre": "AEC3O",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-02-10",
+          "renta": 3.2616,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-06",
+          "renta": 3.2084,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-07",
+          "renta": 3.2616,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-07",
+          "renta": 3.2261,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "AERDO": {
+      "nombre": "AERDO",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-05",
+          "renta": 4.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-07",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-07",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-06",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-02-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-07",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-08-06",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-02-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-06",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-08-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-11-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-02-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-05-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-08-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-11-05",
+          "renta": 2.0,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-02-05",
+          "renta": 2.0,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2032-05-05",
+          "renta": 1.9,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2032-08-05",
+          "renta": 1.8,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2032-11-05",
+          "renta": 1.7,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-02-07",
+          "renta": 1.6,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-05-05",
+          "renta": 1.5,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-08-05",
+          "renta": 1.4,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2033-11-07",
+          "renta": 1.3,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-02-06",
+          "renta": 1.2,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-05-05",
+          "renta": 1.1,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-08-07",
+          "renta": 1.0,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2034-11-06",
+          "renta": 0.9,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-02-05",
+          "renta": 0.8,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-05-07",
+          "renta": 0.7,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-08-06",
+          "renta": 0.6,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2035-11-05",
+          "renta": 0.5,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-02-05",
+          "renta": 0.4,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-05-05",
+          "renta": 0.3,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-08-05",
+          "renta": 0.2,
+          "amortizacion": 5.0
+        },
+        {
+          "fecha": "2036-11-05",
+          "renta": 0.1,
+          "amortizacion": 5.0
+        }
+      ]
+    },
+    "AFCJO": {
+      "nombre": "AFCJO",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-08-06",
+          "renta": 2.3555,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-02-10",
+          "renta": 2.3945,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "AFCKO": {
+      "nombre": "AFCKO",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-08-06",
+          "renta": 3.4712,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-02-10",
+          "renta": 3.5288,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-06",
+          "renta": 3.4712,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-07",
+          "renta": 3.5288,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-07",
+          "renta": 3.4904,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-02-06",
+          "renta": 3.5288,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "AFCMO": {
+      "nombre": "AFCMO",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-10-19",
+          "renta": 1.6295,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-19",
+          "renta": 1.6205,
+          "amortizacion": 100.0
+        }
+      ]
     }
   },
   "ignorados": [
@@ -6966,7 +7362,10 @@
     "BC37E",
     "BLE27",
     "CARP",
+    "D30N7",
+    "GUY28",
     "LK01Q",
+    "PAY0",
     "TVPA",
     "TVPE",
     "TVPP",
