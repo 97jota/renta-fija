@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import time
 import requests
 from datetime import datetime
@@ -12,6 +13,24 @@ DOCTA_CLIENT_ID = os.environ.get("DOCTA_CLIENT_ID")
 DOCTA_CLIENT_SECRET = os.environ.get("DOCTA_CLIENT_SECRET")
 
 BASE_URL_DOCTA = "https://api.doctacapital.com.ar/api/v1"
+
+SUBCLASES_USD = {"HARD_DOLLAR", "BOPREAL"}
+SUBCLASES_ARS = {
+    "DOLLAR_LINKED",
+    "CER",
+    "FIXED_RATE",
+    "TAMAR",
+    "BADLAR",
+    "ON_FIXED_RATE",
+    "ON_CER",
+    "ON_BADLAR",
+    "ON_TAMAR",
+    "ON_DOLLAR_LINKED",
+    "SUB_SOBERANO_FIXED_RATE",
+    "SUB_SOBERANO_CER",
+    "SUB_SOBERANO_BADLAR",
+    "SUB_SOBERANO_TAMAR",
+}
 
 
 def cargar_json():
@@ -51,7 +70,6 @@ def descubrir_tickers_data912():
             if r.status_code == 200:
                 for item in r.json():
                     sym = item.get("symbol", "").strip().upper()
-                    # Tomamos solo tickers base (evitamos duplicados D y C de MEP/CCL)
                     if sym and not sym.endswith(("D", "C")):
                         encontrados[sym] = tipo
         except Exception as e:
@@ -68,6 +86,53 @@ def obtener_cashflow_docta(token, ticker):
         return r.json(), 200
     print(f"  -> Sin datos en Docta para {ticker} (status {r.status_code}: {r.text[:150]})")
     return None, r.status_code
+
+
+def obtener_detalle_docta(token, ticker):
+    """Consulta el detalle del instrumento (name, sub_asset_class, law)."""
+    headers = {"Authorization": f"Bearer {token}"}
+    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}/"
+    r = requests.get(url, headers=headers, timeout=20)
+    if r.status_code == 200:
+        data = r.json().get("data", [])
+        if data:
+            return data[0], 200
+    print(f"  -> Sin detalle en Docta para {ticker} (status {r.status_code})")
+    return None, r.status_code
+
+
+def inferir_moneda_por_nombre(nombre):
+    """Intenta deducir la moneda mirando el nombre completo devuelto por Docta."""
+    if not nombre:
+        return None
+    texto = nombre.upper()
+    if any(k in texto for k in ("DOLLAR LINKED", "DOLLAR_LINKED", "DL ", "D/L", "BADLAR", "TAMAR", "CER", "ARS", "PESOS")):
+        return "ARS"
+    if re.search(r"\b(USD|U\$S|US\$|HD)\b", texto) or "U$S" in texto or "US$" in texto:
+        return "USD"
+    return None
+
+
+def clasificar_activo(subclase, tipo_base, nombre=None):
+    """Devuelve (moneda, tipo_ajustado, requiere_detalle)."""
+    sub = (subclase or "").strip().upper()
+
+    tipo = tipo_base
+    if sub.startswith("SUB_SOBERANO"):
+        tipo = "Bono Provincial"
+    elif sub.startswith("ON"):
+        tipo = "Obligación Negociable"
+
+    if sub in SUBCLASES_USD:
+        return "USD", tipo, False
+    if sub in SUBCLASES_ARS:
+        return "ARS", tipo, False
+
+    # Casos ambiguos: SUB_SOBERANO, ON o vacío
+    moneda_nombre = inferir_moneda_por_nombre(nombre)
+    if moneda_nombre:
+        return moneda_nombre, tipo, False
+    return None, tipo, True
 
 
 def main():
@@ -98,16 +163,21 @@ def main():
     token = obtener_token_docta()
     print("   Token obtenido correctamente.")
 
-    a_consultar = faltantes[:MAX_REQUESTS_DIARIAS]
+    requests_usadas = 0
     agregados = 0
     nuevos_ignorados = 0
 
-    for i, ticker in enumerate(a_consultar):
-        if i > 0:
+    for ticker in faltantes:
+        if requests_usadas >= MAX_REQUESTS_DIARIAS:
+            print(f"Tope diario interno alcanzado ({MAX_REQUESTS_DIARIAS} requests).")
+            break
+
+        if requests_usadas > 0:
             time.sleep(PAUSA_SEGUNDOS)
 
-        print(f"Consultando {ticker} en Docta ({i + 1}/{len(a_consultar)})...")
+        print(f"Consultando cashflow de {ticker} ({requests_usadas + 1}/{MAX_REQUESTS_DIARIAS})...")
         cf, status = obtener_cashflow_docta(token, ticker)
+        requests_usadas += 1
 
         if status == 429:
             print("Límite de Docta alcanzado (429). Se detiene la ejecución por hoy.")
@@ -122,11 +192,36 @@ def main():
         if not cf:
             continue
 
+        meta = cf.get("metadata", {}) if isinstance(cf, dict) else {}
+        subclase = meta.get("subasset_class") or meta.get("sub_asset_class") or ""
+        tipo_base = tickers_mercado.get(ticker, "Bono")
+        moneda, tipo, requiere_detalle = clasificar_activo(subclase, tipo_base)
+        nombre_final = ticker
+        ley = None
+
+        # Solo gastamos una request extra al endpoint de detalle si la subclase es ambigua
+        if requiere_detalle and requests_usadas < MAX_REQUESTS_DIARIAS:
+            time.sleep(PAUSA_SEGUNDOS)
+            print(f"  -> {ticker} tiene subasset_class ambiguo ('{subclase}'). Consultando detalle...")
+            detalle, det_status = obtener_detalle_docta(token, ticker)
+            requests_usadas += 1
+            if det_status == 429:
+                print("Límite de Docta alcanzado (429) al pedir detalle. Se detiene.")
+                break
+            if detalle:
+                nombre_final = detalle.get("name") or ticker
+                ley = detalle.get("law")
+                subclase_det = detalle.get("sub_asset_class") or subclase
+                moneda, tipo, _ = clasificar_activo(subclase_det, tipo_base, nombre_final)
+
+        if not moneda:
+            print(f"   [AVISO] No se pudo determinar moneda para {ticker} (subclase='{subclase}', nombre='{nombre_final}'). Se asigna ARS para revisar.")
+            moneda = "ARS"
+
         pagos = []
         lista_pagos = cf if isinstance(cf, list) else cf.get("data", [])
         for p in lista_pagos:
             fecha = str(p.get("payment_date") or "")[:10]
-            # Usamos el valor ajustado si existe y no es nulo; si no, el valor nominal
             renta = float(
                 p.get("adj_interest_amount")
                 if p.get("adj_interest_amount") is not None
@@ -145,14 +240,18 @@ def main():
                 })
 
         if pagos:
-            bonos_actuales[ticker] = {
-                "nombre": ticker,
-                "tipo": tickers_mercado.get(ticker, "Bono"),
-                "moneda": "USD",
+            entry = {
+                "nombre": nombre_final,
+                "tipo": tipo,
+                "moneda": moneda,
                 "base_nominales": 100,
                 "pagos": pagos,
             }
+            if ley:
+                entry["ley"] = ley
+            bonos_actuales[ticker] = entry
             agregados += 1
+            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', nombre='{nombre_final}'")
 
     if agregados > 0 or nuevos_ignorados > 0:
         db["ignorados"] = sorted(ignorados_set)
