@@ -113,6 +113,19 @@ def inferir_moneda_por_nombre(nombre):
     return None
 
 
+def obtener_ajuste(subclase):
+    sub = (subclase or "").strip().upper()
+    if "CER" in sub:
+        return "CER"
+    if "DOLLAR_LINKED" in sub:
+        return "DOLLAR_LINKED"
+    if "BADLAR" in sub or "TAMAR" in sub:
+        return "TASA_VARIABLE"
+    if sub in SUBCLASES_USD or sub in {"FIXED_RATE", "ON_FIXED_RATE", "SUB_SOBERANO_FIXED_RATE"}:
+        return "FIJO"
+    return None
+
+
 def clasificar_activo(subclase, tipo_base, nombre=None):
     """Devuelve (moneda, tipo_ajustado, requiere_detalle)."""
     sub = (subclase or "").strip().upper()
@@ -194,6 +207,13 @@ def main():
 
         meta = cf.get("metadata", {}) if isinstance(cf, dict) else {}
         subclase = meta.get("subasset_class") or meta.get("sub_asset_class") or ""
+        subclase_final = subclase
+        raw_base = meta.get("nominal_units")
+        base_nominales = (
+            int(raw_base)
+            if isinstance(raw_base, (int, float)) and float(raw_base).is_integer()
+            else (raw_base or 100)
+        )
         tipo_base = tickers_mercado.get(ticker, "Bono")
         moneda, tipo, requiere_detalle = clasificar_activo(subclase, tipo_base)
         nombre_final = ticker
@@ -211,11 +231,11 @@ def main():
             if detalle:
                 nombre_final = detalle.get("name") or ticker
                 ley = detalle.get("law")
-                subclase_det = detalle.get("sub_asset_class") or subclase
-                moneda, tipo, _ = clasificar_activo(subclase_det, tipo_base, nombre_final)
+                subclase_final = detalle.get("sub_asset_class") or subclase
+                moneda, tipo, _ = clasificar_activo(subclase_final, tipo_base, nombre_final)
 
         if not moneda:
-            print(f"   [AVISO] No se pudo determinar moneda para {ticker} (subclase='{subclase}', nombre='{nombre_final}'). Se asigna ARS para revisar.")
+            print(f"   [AVISO] No se pudo determinar moneda para {ticker} (subclase='{subclase_final}', nombre='{nombre_final}'). Se asigna ARS para revisar.")
             moneda = "ARS"
 
         pagos = []
@@ -240,18 +260,21 @@ def main():
                 })
 
         if pagos:
+            ajuste = obtener_ajuste(subclase_final)
             entry = {
                 "nombre": nombre_final,
                 "tipo": tipo,
                 "moneda": moneda,
-                "base_nominales": 100,
+                "base_nominales": base_nominales,
                 "pagos": pagos,
             }
+            if ajuste:
+                entry["ajuste"] = ajuste
             if ley:
                 entry["ley"] = ley
             bonos_actuales[ticker] = entry
             agregados += 1
-            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', nombre='{nombre_final}'")
+            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', ajuste='{ajuste}', base={base_nominales}, nombre='{nombre_final}'")
 
     if agregados > 0 or nuevos_ignorados > 0:
         db["ignorados"] = sorted(ignorados_set)
