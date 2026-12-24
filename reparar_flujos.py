@@ -27,6 +27,19 @@ SUBCLASES_ARS = {
 }
 
 
+def obtener_ajuste(subclase):
+    sub = (subclase or "").strip().upper()
+    if "CER" in sub:
+        return "CER"
+    if "DOLLAR_LINKED" in sub:
+        return "DOLLAR_LINKED"
+    if "BADLAR" in sub or "TAMAR" in sub:
+        return "TASA_VARIABLE"
+    if sub in {"HARD_DOLLAR", "BOPREAL", "FIXED_RATE", "ON_FIXED_RATE", "SUB_SOBERANO_FIXED_RATE"}:
+        return "FIJO"
+    return None
+
+
 def obtener_token():
     r = requests.post(
         f"{BASE_URL_DOCTA}/auth/token",
@@ -92,12 +105,22 @@ def main():
     no_encontrados = []
 
     for ticker, info in bonos.items():
-        if info.get("nombre") != ticker:
-            continue
+        # Si fue cargado manualmente con nombre descriptivo, solo le agregamos "ajuste" si no lo tiene
+        es_manual = info.get("nombre") != ticker
 
         sub = mapa.get(ticker.upper())
         if not sub:
-            no_encontrados.append(ticker)
+            if not es_manual:
+                no_encontrados.append(ticker)
+            continue
+
+        ajuste_nuevo = obtener_ajuste(sub)
+
+        if es_manual:
+            if ajuste_nuevo and info.get("ajuste") != ajuste_nuevo:
+                info["ajuste"] = ajuste_nuevo
+                print(f"Etiquetado ajuste en {ticker} (manual): {ajuste_nuevo} ({sub})")
+                corregidos += 1
             continue
 
         tipo_nuevo = info.get("tipo", "Bono")
@@ -114,13 +137,19 @@ def main():
             ambiguos.append((ticker, sub))
             continue
 
-        if info.get("moneda") != moneda_nueva or info.get("tipo") != tipo_nuevo:
+        if (
+            info.get("moneda") != moneda_nueva
+            or info.get("tipo") != tipo_nuevo
+            or (ajuste_nuevo and info.get("ajuste") != ajuste_nuevo)
+        ):
             print(
                 f"Corrigiendo {ticker}: {info.get('moneda')} -> {moneda_nueva} "
-                f"| {info.get('tipo')} -> {tipo_nuevo} ({sub})"
+                f"| {info.get('tipo')} -> {tipo_nuevo} | ajuste={ajuste_nuevo} ({sub})"
             )
             info["moneda"] = moneda_nueva
             info["tipo"] = tipo_nuevo
+            if ajuste_nuevo:
+                info["ajuste"] = ajuste_nuevo
             corregidos += 1
 
     if corregidos > 0:
