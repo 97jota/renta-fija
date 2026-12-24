@@ -1,0 +1,35 @@
+name: Reparar flujos.json (una sola vez)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reparar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Ejecutar reparacion
+        env:
+          DOCTA_CLIENT_ID: ${{ secrets.DOCTA_CLIENT_ID }}
+          DOCTA_CLIENT_SECRET: ${{ secrets.DOCTA_CLIENT_SECRET }}
+        run: python reparar_flujos.py
+
+      - name: Guardar flujos.json corregido
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add flujos.json
+          git diff --cached --quiet || (git commit -m "Corregir moneda y tipo en flujos.json" && git push)
