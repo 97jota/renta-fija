@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import time
 import requests
 
@@ -8,36 +9,16 @@ BASE_URL_DOCTA = "https://api.doctacapital.com.ar/api/v1"
 DOCTA_CLIENT_ID = os.environ["DOCTA_CLIENT_ID"]
 DOCTA_CLIENT_SECRET = os.environ["DOCTA_CLIENT_SECRET"]
 
-SUBCLASES_USD = {"HARD_DOLLAR", "BOPREAL"}
-SUBCLASES_ARS = {
-    "DOLLAR_LINKED",
-    "CER",
-    "FIXED_RATE",
-    "TAMAR",
-    "BADLAR",
-    "ON_FIXED_RATE",
-    "ON_CER",
-    "ON_BADLAR",
-    "ON_TAMAR",
-    "ON_DOLLAR_LINKED",
-    "SUB_SOBERANO_FIXED_RATE",
-    "SUB_SOBERANO_CER",
-    "SUB_SOBERANO_BADLAR",
-    "SUB_SOBERANO_TAMAR",
-}
+PAUSA_SEGUNDOS = 7
 
-
-def obtener_ajuste(subclase):
-    sub = (subclase or "").strip().upper()
-    if "CER" in sub:
-        return "CER"
-    if "DOLLAR_LINKED" in sub:
-        return "DOLLAR_LINKED"
-    if "BADLAR" in sub or "TAMAR" in sub:
-        return "TASA_VARIABLE"
-    if sub in {"HARD_DOLLAR", "BOPREAL", "FIXED_RATE", "ON_FIXED_RATE", "SUB_SOBERANO_FIXED_RATE"}:
-        return "FIJO"
-    return None
+# Los 27 bonos ambiguos (SUB_SOBERANO y ON)
+AMBIGUOS = [
+    "BDC33", "BDC36", "CO32", "CO35", "ERF25", "ERM33",
+    "NDG34", "NDT25", "PMM29", "PUA36", "SFD34", "SJO35",
+    "AEC3O", "AERDO", "AFCJO", "AFCKO", "AFCMO", "ARC1O",
+    "BACGO", "BACHO", "BF40O", "BF45O", "BF49O", "BF51O",
+    "BGC5O", "BPCTO", "BPCVO",
+]
 
 
 def obtener_token():
@@ -54,41 +35,43 @@ def obtener_token():
     return r.json()["access_token"]
 
 
-def traer_mapa_subclases(token):
+def obtener_detalle(token, ticker):
     headers = {"Authorization": f"Bearer {token}"}
-    mapa = {}
-    cursor = None
-    pagina = 1
+    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}/"
+    r = requests.get(url, headers=headers, timeout=20)
+    if r.status_code == 200:
+        data = r.json().get("data", [])
+        return (data[0] if data else None), 200
+    return None, r.status_code
 
-    while True:
-        params = {"limit": 100}
-        if cursor:
-            params["cursor"] = cursor
 
-        print(f"Consultando página {pagina} de /bonds/instruments...")
-        r = requests.get(
-            f"{BASE_URL_DOCTA}/bonds/instruments",
-            headers=headers,
-            params=params,
-            timeout=20,
-        )
-        r.raise_for_status()
-        body = r.json()
+def inferir_moneda_y_ajuste(nombre):
+    texto = (nombre or "").upper()
 
-        for item in body.get("data", []):
-            ticker = str(item.get("ticker") or "").strip().upper()
-            sub = str(item.get("sub_asset_class") or "").strip().upper()
-            if ticker and sub:
-                mapa[ticker] = sub
+    # Ajuste
+    ajuste = None
+    if "CER" in texto or "UVA" in texto:
+        ajuste = "CER"
+    elif any(k in texto for k in ("DOLLAR LINKED", "DOLLAR_LINKED", "D/L", " DL ")):
+        ajuste = "DOLLAR_LINKED"
+    elif "BADLAR" in texto or "TAMAR" in texto:
+        ajuste = "TASA_VARIABLE"
 
-        pag = body.get("pagination", {})
-        if not pag.get("has_next") or not pag.get("next_cursor"):
-            break
-        cursor = pag["next_cursor"]
-        pagina += 1
-        time.sleep(2)
+    # Moneda
+    moneda = None
+    if ajuste in ("CER", "DOLLAR_LINKED", "TASA_VARIABLE"):
+        moneda = "ARS"
+    elif any(k in texto for k in ("ARS", "PESOS")):
+        moneda = "ARS"
+    elif re.search(r"\b(USD|U\$S|US\$|HD)\b", texto) or "U$S" in texto or "US$" in texto:
+        moneda = "USD"
+        if not ajuste:
+            ajuste = "FIJO"
 
-    return mapa
+    if moneda == "ARS" and not ajuste:
+        ajuste = "FIJO"
+
+    return moneda, ajuste
 
 
 def main():
@@ -96,77 +79,95 @@ def main():
         db = json.load(f)
 
     bonos = db.get("bonos", {})
-    token = obtener_token()
-    mapa = traer_mapa_subclases(token)
-    print(f"Total de instrumentos traídos de Docta: {len(mapa)}\n")
-
     corregidos = 0
-    ambiguos = []
-    no_encontrados = []
 
-    for ticker, info in bonos.items():
-        # Si fue cargado manualmente con nombre descriptivo, solo le agregamos "ajuste" si no lo tiene
-        es_manual = info.get("nombre") != ticker
-
-        sub = mapa.get(ticker.upper())
-        if not sub:
-            if not es_manual:
-                no_encontrados.append(ticker)
-            continue
-
-        ajuste_nuevo = obtener_ajuste(sub)
-
-        if es_manual:
-            if ajuste_nuevo and info.get("ajuste") != ajuste_nuevo:
-                info["ajuste"] = ajuste_nuevo
-                print(f"Etiquetado ajuste en {ticker} (manual): {ajuste_nuevo} ({sub})")
-                corregidos += 1
-            continue
-
-        tipo_nuevo = info.get("tipo", "Bono")
-        if sub.startswith("SUB_SOBERANO"):
-            tipo_nuevo = "Bono Provincial"
-        elif sub.startswith("ON"):
-            tipo_nuevo = "Obligación Negociable"
-
-        if sub in SUBCLASES_USD:
-            moneda_nueva = "USD"
-        elif sub in SUBCLASES_ARS:
-            moneda_nueva = "ARS"
-        else:
-            ambiguos.append((ticker, sub))
-            continue
-
+    # 1. Corregimos BCIUO (ON_UVA) sin gastar request
+    if "BCIUO" in bonos:
+        info = bonos["BCIUO"]
         if (
-            info.get("moneda") != moneda_nueva
-            or info.get("tipo") != tipo_nuevo
-            or (ajuste_nuevo and info.get("ajuste") != ajuste_nuevo)
+            info.get("moneda") != "ARS"
+            or info.get("tipo") != "Obligación Negociable"
+            or info.get("ajuste") != "CER"
         ):
-            print(
-                f"Corrigiendo {ticker}: {info.get('moneda')} -> {moneda_nueva} "
-                f"| {info.get('tipo')} -> {tipo_nuevo} | ajuste={ajuste_nuevo} ({sub})"
-            )
-            info["moneda"] = moneda_nueva
-            info["tipo"] = tipo_nuevo
-            if ajuste_nuevo:
-                info["ajuste"] = ajuste_nuevo
+            info["moneda"] = "ARS"
+            info["tipo"] = "Obligación Negociable"
+            info["ajuste"] = "CER"
             corregidos += 1
+            print("Corregido BCIUO (ON_UVA): ARS | Obligación Negociable | ajuste=CER")
+
+    # 2. Filtramos solo los que todavía no tienen nombre descriptivo
+    pendientes = [
+        t for t in AMBIGUOS
+        if t in bonos and bonos[t].get("nombre") == t
+    ]
+    print(f"Pendientes de consultar detalle en Docta: {len(pendientes)}\n")
+
+    if not pendientes:
+        if corregidos > 0:
+            with open(ARCHIVO_JSON, "w", encoding="utf-8") as f:
+                json.dump(db, f, ensure_ascii=False, indent=2)
+            print(f"Listo: {corregidos} cambios guardados.")
+        else:
+            print("No queda ningún bono ambiguo pendiente.")
+        return
+
+    token = obtener_token()
+    sin_determinar = []
+    cortado_429 = False
+
+    for i, ticker in enumerate(pendientes):
+        if i > 0:
+            time.sleep(PAUSA_SEGUNDOS)
+
+        print(f"Consultando detalle de {ticker} ({i + 1}/{len(pendientes)})...")
+        detalle, status = obtener_detalle(token, ticker)
+
+        if status == 429:
+            print("\nLímite de Docta alcanzado (429). Guardando lo procesado hasta ahora...")
+            cortado_429 = True
+            break
+
+        if not detalle:
+            print(f"  -> Sin datos para {ticker} (status {status})")
+            sin_determinar.append((ticker, f"HTTP {status}"))
+            continue
+
+        nombre = detalle.get("name") or ticker
+        sub = str(detalle.get("sub_asset_class") or "").strip().upper()
+        ley = detalle.get("law")
+        moneda, ajuste = inferir_moneda_y_ajuste(nombre)
+
+        info = bonos[ticker]
+        info["nombre"] = nombre
+        if sub.startswith("SUB_SOBERANO"):
+            info["tipo"] = "Bono Provincial"
+        elif sub.startswith("ON"):
+            info["tipo"] = "Obligación Negociable"
+        if ley:
+            info["ley"] = ley
+        if moneda:
+            info["moneda"] = moneda
+        if ajuste:
+            info["ajuste"] = ajuste
+
+        corregidos += 1
+        print(f"  -> {ticker}: '{nombre}' | moneda={moneda or 'REVISAR'} | ajuste={ajuste or 'REVISAR'} | ley={ley}")
+
+        if not moneda:
+            sin_determinar.append((ticker, nombre))
 
     if corregidos > 0:
         with open(ARCHIVO_JSON, "w", encoding="utf-8") as f:
             json.dump(db, f, ensure_ascii=False, indent=2)
-        print(f"\nListo: {corregidos} activos actualizados en {ARCHIVO_JSON}.")
-    else:
-        print("\nNo hubo cambios para aplicar.")
+        print(f"\nGuardado: {corregidos} activos actualizados en {ARCHIVO_JSON}.")
 
-    if ambiguos:
-        print("\nRevisar manualmente (subclase ambigua):")
-        for t, s in ambiguos:
-            print(f"  - {t}: {s}")
+    if sin_determinar:
+        print("\nRevisar manualmente (no se detectó moneda en el nombre):")
+        for t, n in sin_determinar:
+            print(f"  - {t}: {n}")
 
-    if no_encontrados:
-        print("\nNo aparecieron en /bonds/instruments:")
-        print("  " + ", ".join(no_encontrados))
+    if cortado_429:
+        print("\nQuedaron pendientes por límite 429. Volvé a correr el workflow cuando se reinicie el cupo.")
 
 
 if __name__ == "__main__":
