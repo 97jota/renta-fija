@@ -37,7 +37,8 @@
           "renta": 0.05,
           "amortizacion": 10.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "GD29": {
       "nombre": "Bono Global Argentina 2029 (Ley NY)",
@@ -75,7 +76,8 @@
           "renta": 0.05,
           "amortizacion": 10.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AL30": {
       "nombre": "Bono Nación Argentina 2030 (Ley Arg)",
@@ -123,7 +125,8 @@
           "renta": 0.06,
           "amortizacion": 8.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "GD30": {
       "nombre": "Bono Global Argentina 2030 (Ley NY)",
@@ -171,7 +174,8 @@
           "renta": 0.06,
           "amortizacion": 8.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AL35": {
       "nombre": "Bono Nación Argentina 2035 (Ley Arg)",
@@ -269,7 +273,8 @@
           "renta": 0.25,
           "amortizacion": 10.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "GD35": {
       "nombre": "Bono Global Argentina 2035 (Ley NY)",
@@ -367,7 +372,8 @@
           "renta": 0.25,
           "amortizacion": 10.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AE38": {
       "nombre": "Bono Nación Argentina 2038 (Ley Arg)",
@@ -490,7 +496,8 @@
           "renta": 0.114,
           "amortizacion": 4.555
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "GD38": {
       "nombre": "Bono Global Argentina 2038 (Ley NY)",
@@ -613,7 +620,8 @@
           "renta": 0.114,
           "amortizacion": 4.555
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AL41": {
       "nombre": "Bono Nación Argentina 2041 (Ley Arg)",
@@ -656,7 +664,8 @@
           "renta": 2.179,
           "amortizacion": 3.571
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "GD41": {
       "nombre": "Bono Global Argentina 2041 (Ley NY)",
@@ -699,7 +708,8 @@
           "renta": 2.179,
           "amortizacion": 3.571
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AO28": {
       "nombre": "Bono Tesoro Nacional 6% 31/10/28 USD",
@@ -822,7 +832,8 @@
           "renta": 0.52,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AO29": {
       "nombre": "Bono del Tesoro Nacional Tasa Fija 6.00% USD Vto. 10-2029",
@@ -1005,7 +1016,8 @@
           "renta": 0.53,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AN29": {
       "nombre": "BONAR V. 2029 - USD 6,5%",
@@ -1043,7 +1055,8 @@
           "renta": 3.25,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BYZ1O": {
       "nombre": "Banco Galicia. Clase XXXIII. Serie 1. Tasa fija 3.25%. USD. Vto. 08-2027.",
@@ -1623,7 +1636,8 @@
           "renta": 61.1,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "S29E7": {
       "nombre": "LECAP. TEM 2.25%. ARS. Vto. 01-2027.",
@@ -1638,7 +1652,8 @@
           "renta": 11.68,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "S16F7": {
       "nombre": "LECAP TEM 2.20%. ARS. Vto. 02-2027.",
@@ -1653,7 +1668,8 @@
           "renta": 5.67,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "S16A7": {
       "nombre": "LECAP. TEM 2.36%. ARS. Vto. 04-2027.",
@@ -1668,7 +1684,8 @@
           "renta": 9.86,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "T30A7": {
       "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 30/04/27 $",
@@ -1683,7 +1700,8 @@
           "renta": 57.34,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "T31Y7": {
       "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 31/05/27 $",
@@ -1698,7 +1716,8 @@
           "renta": 51.44,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "T30J7": {
       "nombre": "BONO TESORO NACIONAL CAPITALIZABLE 30/06/27 $",
@@ -1713,7 +1732,8 @@
           "renta": 56.04,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "S16L7": {
       "nombre": "LECAP. TEM 2.50%. ARS. Vto. 07-2027.",
@@ -1728,7 +1748,8 @@
           "renta": 20.44,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "AO27": {
       "nombre": "AO27",
@@ -1836,12 +1857,13 @@
           "renta": 0.4833,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BAF27": {
       "nombre": "BAF27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -1919,12 +1941,13 @@
           "renta": 1.36,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BAM27": {
       "nombre": "BAM27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -1967,12 +1990,13 @@
           "renta": 3.8251,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BAO27": {
       "nombre": "BAO27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -2010,12 +2034,13 @@
           "renta": 8.3667,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BDC28": {
       "nombre": "BDC28",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -2223,7 +2248,8 @@
           "renta": 6.7551,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BDC33": {
       "nombre": "BDC33",
@@ -2462,7 +2488,8 @@
           "renta": 1.2671,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BPOA8": {
       "nombre": "BPOA8",
@@ -2505,7 +2532,8 @@
           "renta": 1.5123,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "DNCAO": {
       "nombre": "ON EDENOR 9.5 28/04/2033",
@@ -2623,7 +2651,8 @@
           "renta": 1.2671,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BPOB8": {
       "nombre": "BPOB8",
@@ -2666,7 +2695,8 @@
           "renta": 1.4959,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BPOC7": {
       "nombre": "BPOC7",
@@ -2709,7 +2739,8 @@
           "renta": 1.2569,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "BPOD7": {
       "nombre": "BPOD7",
@@ -2752,12 +2783,13 @@
           "renta": 1.2671,
           "amortizacion": 50.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "CO2D7": {
       "nombre": "CO2D7",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -2800,7 +2832,8 @@
           "renta": 7.6969,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "CO32": {
       "nombre": "CO32",
@@ -2980,8 +3013,8 @@
     },
     "CO3D7": {
       "nombre": "CO3D7",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3004,12 +3037,13 @@
           "renta": 4.9464,
           "amortizacion": 100.9049
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "COD7": {
       "nombre": "COD7",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3042,12 +3076,13 @@
           "renta": 6.4476,
           "amortizacion": 132.621
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "COY27": {
       "nombre": "COY27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3080,12 +3115,13 @@
           "renta": 4.0267,
           "amortizacion": 180.4471
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "CUAP": {
       "nombre": "CUAP",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3408,12 +3444,13 @@
           "renta": 69.6079,
           "amortizacion": 4206.1602
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "DICP": {
       "nombre": "DICP",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3716,12 +3753,13 @@
           "renta": 112.136,
           "amortizacion": 3846.7313
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "DIP0": {
       "nombre": "DIP0",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -3964,7 +4002,8 @@
           "renta": 112.136,
           "amortizacion": 3846.7313
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "ERF25": {
       "nombre": "ERF25",
@@ -4428,7 +4467,8 @@
           "renta": 0.0568,
           "amortizacion": 2.2727
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "NDG34": {
       "nombre": "NDG34",
@@ -4659,7 +4699,7 @@
     "PAP0": {
       "nombre": "PAP0",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -4952,12 +4992,13 @@
           "renta": 18.9483,
           "amortizacion": 3031.2634
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "PARP": {
       "nombre": "PARP",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5315,12 +5356,13 @@
           "renta": 18.9483,
           "amortizacion": 3031.2634
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "PBA27": {
       "nombre": "PBA27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5343,12 +5385,13 @@
           "renta": 7.9767,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "PBA28": {
       "nombre": "PBA28",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5371,12 +5414,13 @@
           "renta": 5.2594,
           "amortizacion": 118.1885
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "PBM27": {
       "nombre": "PBM27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5404,12 +5448,13 @@
           "renta": 7.6031,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "PMA28": {
       "nombre": "PMA28",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5452,7 +5497,8 @@
           "renta": 2.4097,
           "amortizacion": 120.634
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "PMM29": {
       "nombre": "PMM29",
@@ -5545,7 +5591,7 @@
     "PR17": {
       "nombre": "PR17",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -5688,7 +5734,8 @@
           "renta": 5.6374,
           "amortizacion": -0.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "PUA36": {
       "nombre": "PUA36",
@@ -5998,8 +6045,8 @@
     },
     "SFN27": {
       "nombre": "SFN27",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6062,7 +6109,8 @@
           "renta": 2.5581,
           "amortizacion": 33.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "SJO35": {
       "nombre": "SJO35",
@@ -6165,7 +6213,7 @@
     "TMF27": {
       "nombre": "TMF27",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6173,12 +6221,13 @@
           "renta": 37.9103,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "TMF28": {
       "nombre": "TMF28",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6186,12 +6235,13 @@
           "renta": 76.4134,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "TMG27": {
       "nombre": "TMG27",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6199,12 +6249,13 @@
           "renta": 52.9722,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "TMG28": {
       "nombre": "TMG28",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6212,12 +6263,13 @@
           "renta": 107.4674,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "TML27": {
       "nombre": "TML27",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6225,12 +6277,13 @@
           "renta": 37.802,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "TMVE8": {
       "nombre": "TMVE8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6238,12 +6291,13 @@
           "renta": 0.0,
           "amortizacion": 162294.3
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "TX28": {
       "nombre": "TX28",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6326,12 +6380,13 @@
           "renta": 4.4021,
           "amortizacion": 391.2963
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TX31": {
       "nombre": "TX31",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6429,12 +6484,13 @@
           "renta": 2.3827,
           "amortizacion": 188.0367
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TXMD8": {
       "nombre": "TXMD8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6442,12 +6498,13 @@
           "renta": 0.0,
           "amortizacion": 113.1109
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TXMD9": {
       "nombre": "TXMD9",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6455,12 +6512,13 @@
           "renta": 0.0,
           "amortizacion": 113.1109
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TXMJ0": {
       "nombre": "TXMJ0",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6468,12 +6526,13 @@
           "renta": 0.0,
           "amortizacion": 113.1109
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TXMJ8": {
       "nombre": "TXMJ8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6481,12 +6540,13 @@
           "renta": 0.0,
           "amortizacion": 116.3587
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TXMJ9": {
       "nombre": "TXMJ9",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6494,12 +6554,13 @@
           "renta": 0.0,
           "amortizacion": 118.1885
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TY30P": {
       "nombre": "TY30P",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6552,12 +6613,13 @@
           "renta": 14.75,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "TZV27": {
       "nombre": "TZV27",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6565,12 +6627,13 @@
           "renta": 0.0,
           "amortizacion": 162294.3
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "TZV28": {
       "nombre": "TZV28",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6578,12 +6641,13 @@
           "renta": 0.0,
           "amortizacion": 162294.3
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "TZVD8": {
       "nombre": "TZVD8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6591,12 +6655,13 @@
           "renta": 0.0,
           "amortizacion": 162294.3
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "TZX27": {
       "nombre": "TZX27",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6604,12 +6669,13 @@
           "renta": 0.0,
           "amortizacion": 440.2142
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZX28": {
       "nombre": "TZX28",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6617,12 +6683,13 @@
           "renta": 0.0,
           "amortizacion": 440.2142
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXA7": {
       "nombre": "TZXA7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6630,12 +6697,13 @@
           "renta": 0.0,
           "amortizacion": 135.3182
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXD7": {
       "nombre": "TZXD7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6643,12 +6711,13 @@
           "renta": 0.0,
           "amortizacion": 325.4545
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXD8": {
       "nombre": "TZXD8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6656,12 +6725,13 @@
           "renta": 0.0,
           "amortizacion": 111.4527
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXM7": {
       "nombre": "TZXM7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6669,7 +6739,8 @@
           "renta": 0.0,
           "amortizacion": 244.1443
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "IRCOO": {
       "nombre": "ON IRSA CL23 U$S 23/10/2029",
@@ -6767,7 +6838,7 @@
     "TZXM8": {
       "nombre": "TZXM8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6775,12 +6846,13 @@
           "renta": 0.0,
           "amortizacion": 122.089
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXM9": {
       "nombre": "TZXM9",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6788,12 +6860,13 @@
           "renta": 0.0,
           "amortizacion": 121.7276
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXO7": {
       "nombre": "TZXO7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6801,12 +6874,13 @@
           "renta": 0.0,
           "amortizacion": 111.5335
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXS7": {
       "nombre": "TZXS7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6814,12 +6888,13 @@
           "renta": 0.0,
           "amortizacion": 122.2137
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXS8": {
       "nombre": "TZXS8",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6827,12 +6902,13 @@
           "renta": 0.0,
           "amortizacion": 122.2137
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXY7": {
       "nombre": "TZXY7",
       "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6840,12 +6916,13 @@
           "renta": 0.0,
           "amortizacion": 133.8191
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "BAS27": {
       "nombre": "BAS27",
-      "tipo": "Letra",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6868,12 +6945,13 @@
           "renta": 7.4753,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BGS27": {
       "nombre": "BGS27",
-      "tipo": "Letra",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6896,12 +6974,13 @@
           "renta": 8.1162,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BUE27": {
       "nombre": "BUE27",
-      "tipo": "Letra",
-      "moneda": "USD",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6919,12 +6998,13 @@
           "renta": 2.8626,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "D10Y7": {
       "nombre": "D10Y7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6932,12 +7012,13 @@
           "renta": 0.0,
           "amortizacion": 162789.35
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "D12M7": {
       "nombre": "D12M7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6945,12 +7026,13 @@
           "renta": 0.0,
           "amortizacion": 162789.35
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "D15E7": {
       "nombre": "D15E7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6958,12 +7040,13 @@
           "renta": 0.0,
           "amortizacion": 162789.35
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "D29E7": {
       "nombre": "D29E7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6971,12 +7054,13 @@
           "renta": 0.0,
           "amortizacion": 162770.7
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "D31M7": {
       "nombre": "D31M7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6984,12 +7068,13 @@
           "renta": 0.0,
           "amortizacion": 162770.7
         }
-      ]
+      ],
+      "ajuste": "DOLLAR_LINKED"
     },
     "M10Y7": {
       "nombre": "M10Y7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6997,12 +7082,13 @@
           "renta": 13.4416,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "M30A7": {
       "nombre": "M30A7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7010,12 +7096,13 @@
           "renta": 11.9869,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "S26F7": {
       "nombre": "S26F7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7023,12 +7110,13 @@
           "renta": 8.3676,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "S31G7": {
       "nombre": "S31G7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7036,12 +7124,13 @@
           "renta": 24.487,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "FIJO"
     },
     "X29E7": {
       "nombre": "X29E7",
       "tipo": "Letra",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7049,7 +7138,8 @@
           "renta": 0.0,
           "amortizacion": 110.7626
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "AEC3O": {
       "nombre": "AEC3O",
@@ -7359,7 +7449,7 @@
     "AFCNO": {
       "nombre": "AFCNO",
       "tipo": "Obligación Negociable",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7382,7 +7472,8 @@
           "renta": 7.126,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "ARC1O": {
       "nombre": "ARC1O",
@@ -7737,7 +7828,7 @@
     "BF46O": {
       "nombre": "BF46O",
       "tipo": "Obligación Negociable",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7760,12 +7851,13 @@
           "renta": 6.9249,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BF47O": {
       "nombre": "BF47O",
       "tipo": "Obligación Negociable",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7788,7 +7880,8 @@
           "renta": 7.1584,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BF49O": {
       "nombre": "BF49O",
@@ -7852,7 +7945,7 @@
     "BNCXO": {
       "nombre": "BNCXO",
       "tipo": "Obligación Negociable",
-      "moneda": "USD",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -7875,7 +7968,8 @@
           "renta": 7.0027,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ajuste": "TASA_VARIABLE"
     },
     "BPCTO": {
       "nombre": "BPCTO",
