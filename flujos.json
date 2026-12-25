@@ -6789,8 +6789,8 @@
     },
     "BCIUO": {
       "nombre": "BCIUO",
-      "tipo": "Bono Soberano",
-      "moneda": "USD",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
       "base_nominales": 100,
       "pagos": [
         {
@@ -6833,7 +6833,8 @@
           "renta": 1.1687,
           "amortizacion": 62.5015
         }
-      ]
+      ],
+      "ajuste": "CER"
     },
     "TZXM8": {
       "nombre": "TZXM8",
