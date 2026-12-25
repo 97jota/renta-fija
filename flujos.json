@@ -6292,7 +6292,8 @@
           "amortizacion": 162294.3
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "TX28": {
       "nombre": "TX28",
@@ -6628,7 +6629,8 @@
           "amortizacion": 162294.3
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "TZV28": {
       "nombre": "TZV28",
@@ -6642,7 +6644,8 @@
           "amortizacion": 162294.3
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "TZVD8": {
       "nombre": "TZVD8",
@@ -6656,7 +6659,8 @@
           "amortizacion": 162294.3
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "TZX27": {
       "nombre": "TZX27",
@@ -7014,7 +7018,8 @@
           "amortizacion": 162789.35
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "D12M7": {
       "nombre": "D12M7",
@@ -7028,7 +7033,8 @@
           "amortizacion": 162789.35
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "D15E7": {
       "nombre": "D15E7",
@@ -7042,7 +7048,8 @@
           "amortizacion": 162789.35
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "D29E7": {
       "nombre": "D29E7",
@@ -7056,7 +7063,8 @@
           "amortizacion": 162770.7
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1622.94
     },
     "D31M7": {
       "nombre": "D31M7",
