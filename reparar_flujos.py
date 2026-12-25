@@ -37,7 +37,8 @@ def obtener_token():
 
 def obtener_detalle(token, ticker):
     headers = {"Authorization": f"Bearer {token}"}
-    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}/"
+    # Sin barra final "/" para coincidir con la ruta OpenAPI de Docta
+    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}"
     r = requests.get(url, headers=headers, timeout=20)
     if r.status_code == 200:
         data = r.json().get("data", [])
@@ -48,7 +49,6 @@ def obtener_detalle(token, ticker):
 def inferir_moneda_y_ajuste(nombre):
     texto = (nombre or "").upper()
 
-    # Ajuste
     ajuste = None
     if "CER" in texto or "UVA" in texto:
         ajuste = "CER"
@@ -57,7 +57,6 @@ def inferir_moneda_y_ajuste(nombre):
     elif "BADLAR" in texto or "TAMAR" in texto:
         ajuste = "TASA_VARIABLE"
 
-    # Moneda
     moneda = None
     if ajuste in ("CER", "DOLLAR_LINKED", "TASA_VARIABLE"):
         moneda = "ARS"
@@ -79,23 +78,6 @@ def main():
         db = json.load(f)
 
     bonos = db.get("bonos", {})
-    corregidos = 0
-
-    # 1. Corregimos BCIUO (ON_UVA) sin gastar request
-    if "BCIUO" in bonos:
-        info = bonos["BCIUO"]
-        if (
-            info.get("moneda") != "ARS"
-            or info.get("tipo") != "Obligación Negociable"
-            or info.get("ajuste") != "CER"
-        ):
-            info["moneda"] = "ARS"
-            info["tipo"] = "Obligación Negociable"
-            info["ajuste"] = "CER"
-            corregidos += 1
-            print("Corregido BCIUO (ON_UVA): ARS | Obligación Negociable | ajuste=CER")
-
-    # 2. Filtramos solo los que todavía no tienen nombre descriptivo
     pendientes = [
         t for t in AMBIGUOS
         if t in bonos and bonos[t].get("nombre") == t
@@ -103,15 +85,11 @@ def main():
     print(f"Pendientes de consultar detalle en Docta: {len(pendientes)}\n")
 
     if not pendientes:
-        if corregidos > 0:
-            with open(ARCHIVO_JSON, "w", encoding="utf-8") as f:
-                json.dump(db, f, ensure_ascii=False, indent=2)
-            print(f"Listo: {corregidos} cambios guardados.")
-        else:
-            print("No queda ningún bono ambiguo pendiente.")
+        print("No queda ningún bono ambiguo pendiente.")
         return
 
     token = obtener_token()
+    corregidos = 0
     sin_determinar = []
     cortado_429 = False
 
