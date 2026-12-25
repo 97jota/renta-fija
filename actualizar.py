@@ -44,6 +44,19 @@ def guardar_json(data):
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def obtener_tc_mayorista():
+    """Obtiene el tipo de cambio oficial mayorista (venta) desde DolarApi."""
+    try:
+        r = requests.get("https://dolarapi.com/v1/dolares/mayorista", timeout=10)
+        if r.status_code == 200:
+            venta = r.json().get("venta")
+            if venta and float(venta) > 0:
+                return round(float(venta), 2)
+    except Exception as e:
+        print(f"No se pudo obtener TC mayorista: {e}")
+    return None
+
+
 def obtener_token_docta():
     url = f"{BASE_URL_DOCTA}/auth/token"
     payload = {
@@ -172,7 +185,14 @@ def main():
         print("No hay tickers nuevos para agregar hoy.")
         return
 
-    print("2. Autenticando en Docta...")
+    print("2. Obteniendo TC mayorista de referencia (DolarApi)...")
+    tc_mayorista_hoy = obtener_tc_mayorista()
+    if tc_mayorista_hoy:
+        print(f"   TC mayorista hoy: ${tc_mayorista_hoy}")
+    else:
+        print("   [AVISO] Sin TC mayorista disponible hoy; si entra algún DL quedará sin tc_base.")
+
+    print("3. Autenticando en Docta...")
     token = obtener_token_docta()
     print("   Token obtenido correctamente.")
 
@@ -270,11 +290,14 @@ def main():
             }
             if ajuste:
                 entry["ajuste"] = ajuste
+            if ajuste == "DOLLAR_LINKED" and tc_mayorista_hoy:
+                entry["tc_base"] = tc_mayorista_hoy
             if ley:
                 entry["ley"] = ley
             bonos_actuales[ticker] = entry
             agregados += 1
-            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', ajuste='{ajuste}', base={base_nominales}, nombre='{nombre_final}'")
+            extra_tc = f", tc_base={entry['tc_base']}" if "tc_base" in entry else ""
+            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', ajuste='{ajuste}'{extra_tc}, base={base_nominales}, nombre='{nombre_final}'")
 
     if agregados > 0 or nuevos_ignorados > 0:
         db["ignorados"] = sorted(ignorados_set)
