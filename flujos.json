@@ -2252,8 +2252,8 @@
       "ajuste": "TASA_VARIABLE"
     },
     "BDC33": {
-      "nombre": "BDC33",
-      "tipo": "Bono Soberano",
+      "nombre": "Cdad. De Buenos Aires 2033 U$S 7.8% (BDC33)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -2337,11 +2337,13 @@
           "renta": 1.3147,
           "amortizacion": 33.34
         }
-      ]
+      ],
+      "ley": "Ley Inglesa",
+      "ajuste": "FIJO"
     },
     "BDC36": {
-      "nombre": "BDC36",
-      "tipo": "Bono Soberano",
+      "nombre": "Cdad. De Buenos Aires 2036 U$S 7.05% (BDC36)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -2445,7 +2447,9 @@
           "renta": 1.1752,
           "amortizacion": 33.34
         }
-      ]
+      ],
+      "ley": "Ley Inglesa",
+      "ajuste": "FIJO"
     },
     "BPOA7": {
       "nombre": "BPOA7",
@@ -2836,8 +2840,8 @@
       "ajuste": "TASA_VARIABLE"
     },
     "CO32": {
-      "nombre": "CO32",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Córdoba 2032 U$S 9.75% (CO32)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -2911,11 +2915,13 @@
           "renta": 1.6575,
           "amortizacion": 34.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "CO35": {
-      "nombre": "CO35",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Córdoba 2035 U$S 8.60% (CO35)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -3009,7 +3015,9 @@
           "renta": 1.462,
           "amortizacion": 34.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "CO3D7": {
       "nombre": "CO3D7",
@@ -4006,8 +4014,8 @@
       "ajuste": "CER"
     },
     "ERF25": {
-      "nombre": "ERF25",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Entre Ríos 2028 U$S 8.75% (ERF25)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -4126,11 +4134,13 @@
           "renta": 0.3713,
           "amortizacion": 9.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "ERM33": {
-      "nombre": "ERM33",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Entre Ríos 2033 U$S 9.55% (ERM33)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -4204,7 +4214,9 @@
           "renta": 1.592,
           "amortizacion": 33.34
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "GD46": {
       "nombre": "GD46",
@@ -4471,8 +4483,8 @@
       "ajuste": "FIJO"
     },
     "NDG34": {
-      "nombre": "NDG34",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Neuquén 2034 U$S 7.35% (NDG34)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -4556,11 +4568,13 @@
           "renta": 1.2356,
           "amortizacion": 34.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "NDT25": {
-      "nombre": "NDT25",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Neuquén 2030 U$S 7.50% (NDT25)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -4694,7 +4708,9 @@
           "renta": 0.2644,
           "amortizacion": 7.6923
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "PAP0": {
       "nombre": "PAP0",
@@ -5501,8 +5517,8 @@
       "ajuste": "CER"
     },
     "PMM29": {
-      "nombre": "PMM29",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Mendoza 2029 U$S 5.75% (PMM29)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -5586,7 +5602,9 @@
           "renta": 0.2212,
           "amortizacion": 7.6923
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "PR17": {
       "nombre": "PR17",
@@ -5738,8 +5756,8 @@
       "ajuste": "TASA_VARIABLE"
     },
     "PUA36": {
-      "nombre": "PUA36",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Chubut 2036 U$S 9.45% (PUA36)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -5943,11 +5961,13 @@
           "renta": 0.0844,
           "amortizacion": 3.5714
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "SFD34": {
-      "nombre": "SFD34",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De Santa Fe 2034 U$S 8.10% (SFD34)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -6041,7 +6061,9 @@
           "renta": 1.0125,
           "amortizacion": 25.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "SFN27": {
       "nombre": "SFN27",
@@ -6113,8 +6135,8 @@
       "ajuste": "TASA_VARIABLE"
     },
     "SJO35": {
-      "nombre": "SJO35",
-      "tipo": "Bono Soberano",
+      "nombre": "Pcia. De San Juan 2035 U$S 9.55% (SJO35)",
+      "tipo": "Bono Provincial",
       "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
@@ -6208,7 +6230,9 @@
           "renta": 1.6235,
           "amortizacion": 34.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "TMF27": {
       "nombre": "TMF27",
@@ -7151,7 +7175,7 @@
       "ajuste": "CER"
     },
     "AEC3O": {
-      "nombre": "AEC3O",
+      "nombre": "Aes Argentina Generación S.A. 2028 U$S 6.47% (AEC3O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7176,10 +7200,12 @@
           "renta": 3.2261,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "AERDO": {
-      "nombre": "AERDO",
+      "nombre": "Aeropuertos Argentina 2000 S.A. 2036 U$S 8.00% (AERDO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7379,10 +7405,12 @@
           "renta": 0.1,
           "amortizacion": 5.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "AFCJO": {
-      "nombre": "AFCJO",
+      "nombre": "Banco Comafi S.A. 2027 U$S 4.75% (AFCJO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7397,7 +7425,9 @@
           "renta": 2.3945,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "AFCKO": {
       "nombre": "AFCKO",
