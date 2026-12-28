@@ -7102,7 +7102,8 @@
           "amortizacion": 162770.7
         }
       ],
-      "ajuste": "DOLLAR_LINKED"
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1627.70
     },
     "M10Y7": {
       "nombre": "M10Y7",
