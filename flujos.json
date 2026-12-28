@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-24",
+  "ultima_actualizacion": "2026-12-28",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -7103,7 +7103,7 @@
         }
       ],
       "ajuste": "DOLLAR_LINKED",
-      "tc_base": 1627.70
+      "tc_base": 1627.7
     },
     "M10Y7": {
       "nombre": "M10Y7",
@@ -8080,6 +8080,35 @@
       ],
       "ley": "Ley Argentina",
       "ajuste": "FIJO"
+    },
+    "TTD26": {
+      "nombre": "TTD26",
+      "tipo": "Bono Soberano",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-12-15",
+          "renta": 80.9658,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "TASA_VARIABLE"
+    },
+    "D30N6": {
+      "nombre": "D30N6",
+      "tipo": "Letra",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-30",
+          "renta": 0.0,
+          "amortizacion": 160862.04
+        }
+      ],
+      "ajuste": "DOLLAR_LINKED",
+      "tc_base": 1630.0
     }
   },
   "ignorados": [
