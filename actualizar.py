@@ -199,6 +199,7 @@ def main():
     requests_usadas = 0
     agregados = 0
     nuevos_ignorados = 0
+    hoy_str = datetime.utcnow().strftime("%Y-%m-%d")
 
     for ticker in faltantes:
         if requests_usadas >= MAX_REQUESTS_DIARIAS:
@@ -223,6 +224,42 @@ def main():
             continue
 
         if not cf:
+            continue
+
+        pagos = []
+        lista_pagos = cf if isinstance(cf, list) else cf.get("data", [])
+        for p in lista_pagos:
+            fecha = str(p.get("payment_date") or "")[:10]
+            renta = float(
+                p.get("adj_interest_amount")
+                if p.get("adj_interest_amount") is not None
+                else (p.get("interest_amount") or 0)
+            )
+            amort = float(
+                p.get("adj_capital")
+                if p.get("adj_capital") is not None
+                else (p.get("capital") or 0)
+            )
+            if fecha:
+                pagos.append({
+                    "fecha": fecha,
+                    "renta": round(renta, 4),
+                    "amortizacion": round(amort, 4),
+                })
+
+        if not pagos:
+            ignorados.append(ticker)
+            ignorados_set.add(ticker)
+            nuevos_ignorados += 1
+            print(f"  -> Sin pagos para {ticker}. Agregado a ignorados.")
+            continue
+
+        ultima_fecha = max(p["fecha"] for p in pagos)
+        if ultima_fecha < hoy_str:
+            ignorados.append(ticker)
+            ignorados_set.add(ticker)
+            nuevos_ignorados += 1
+            print(f"  -> {ticker} ya venció ({ultima_fecha}). Agregado a ignorados.")
             continue
 
         meta = cf.get("metadata", {}) if isinstance(cf, dict) else {}
@@ -258,53 +295,31 @@ def main():
             print(f"   [AVISO] No se pudo determinar moneda para {ticker} (subclase='{subclase_final}', nombre='{nombre_final}'). Se asigna ARS para revisar.")
             moneda = "ARS"
 
-        pagos = []
-        lista_pagos = cf if isinstance(cf, list) else cf.get("data", [])
-        for p in lista_pagos:
-            fecha = str(p.get("payment_date") or "")[:10]
-            renta = float(
-                p.get("adj_interest_amount")
-                if p.get("adj_interest_amount") is not None
-                else (p.get("interest_amount") or 0)
-            )
-            amort = float(
-                p.get("adj_capital")
-                if p.get("adj_capital") is not None
-                else (p.get("capital") or 0)
-            )
-            if fecha:
-                pagos.append({
-                    "fecha": fecha,
-                    "renta": round(renta, 4),
-                    "amortizacion": round(amort, 4),
-                })
-
-        if pagos:
-            ajuste = obtener_ajuste(subclase_final)
-            entry = {
-                "nombre": nombre_final,
-                "tipo": tipo,
-                "moneda": moneda,
-                "base_nominales": base_nominales,
-                "pagos": pagos,
-            }
-            if ajuste:
-                entry["ajuste"] = ajuste
-            if ajuste == "DOLLAR_LINKED" and tc_mayorista_hoy:
-                entry["tc_base"] = tc_mayorista_hoy
-            if ley:
-                entry["ley"] = ley
-            bonos_actuales[ticker] = entry
-            agregados += 1
-            extra_tc = f", tc_base={entry['tc_base']}" if "tc_base" in entry else ""
-            print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', ajuste='{ajuste}'{extra_tc}, base={base_nominales}, nombre='{nombre_final}'")
+        ajuste = obtener_ajuste(subclase_final)
+        entry = {
+            "nombre": nombre_final,
+            "tipo": tipo,
+            "moneda": moneda,
+            "base_nominales": base_nominales,
+            "pagos": pagos,
+        }
+        if ajuste:
+            entry["ajuste"] = ajuste
+        if ajuste == "DOLLAR_LINKED" and tc_mayorista_hoy:
+            entry["tc_base"] = tc_mayorista_hoy
+        if ley:
+            entry["ley"] = ley
+        bonos_actuales[ticker] = entry
+        agregados += 1
+        extra_tc = f", tc_base={entry['tc_base']}" if "tc_base" in entry else ""
+        print(f"   -> Guardado {ticker}: tipo='{tipo}', moneda='{moneda}', ajuste='{ajuste}'{extra_tc}, base={base_nominales}, nombre='{nombre_final}'")
 
     if agregados > 0 or nuevos_ignorados > 0:
         db["ignorados"] = sorted(ignorados_set)
         guardar_json(db)
         print(
             f"Listo: se agregaron {agregados} nuevos activos "
-            f"y se ignoraron {nuevos_ignorados} tickers (404) en {ARCHIVO_JSON}."
+            f"y se ignoraron {nuevos_ignorados} tickers (404 o vencidos) en {ARCHIVO_JSON}."
         )
     else:
         print("No hubo cambios para guardar en esta ejecución.")
