@@ -375,6 +375,81 @@
       ],
       "ajuste": "FIJO"
     },
+    "TLCPO": {
+      "nombre": "ON Telecom Arg - USD 9.25% - Vto 28/05/2033",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "CCL",
+      "fecha_vencimiento": "2033-05-28",
+      "base_nominales": 100,
+      "pagos": [
+      {
+        "fecha": "2027-05-28",
+        "renta": 4.59,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2027-11-28",
+        "renta": 4.66,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-05-28",
+        "renta": 4.61,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-11-28",
+        "renta": 4.66,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-05-28",
+        "renta": 4.59,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-11-28",
+        "renta": 4.66,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-05-28",
+        "renta": 4.59,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-11-28",
+        "renta": 4.66,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2031-05-28",
+        "renta": 4.59,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2031-11-28",
+        "renta": 4.66,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2032-05-28",
+        "renta": 4.61,
+        "amortizacion": 50.0
+      },
+      {
+        "fecha": "2032-11-28",
+        "renta": 2.33,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2033-05-28",
+        "renta": 2.29,
+        "amortizacion": 50.0
+      }
+    ]
+  },
     "AE38": {
       "nombre": "Bono Nación Argentina 2038 (Ley Arg)",
       "tipo": "Bono Soberano",
