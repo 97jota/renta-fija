@@ -7430,7 +7430,7 @@
       "ajuste": "FIJO"
     },
     "AFCKO": {
-      "nombre": "AFCKO",
+      "nombre": "Banco Comafi S.A. 2029 U$S 7.00% (AFCKO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7465,10 +7465,12 @@
           "renta": 3.5288,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "AFCMO": {
-      "nombre": "AFCMO",
+      "nombre": "Banco Comafi S.A. 2027 U$S 3.25% (AFCMO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7483,7 +7485,9 @@
           "renta": 1.6205,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "AFCNO": {
       "nombre": "AFCNO",
@@ -7515,7 +7519,7 @@
       "ajuste": "TASA_VARIABLE"
     },
     "ARC1O": {
-      "nombre": "ARC1O",
+      "nombre": "Aeropuertos Argentina 2000 S.A. 2031 U$S 8.50% (ARC1O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7715,10 +7719,12 @@
           "renta": 0.097,
           "amortizacion": 4.5636
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "BACGO": {
-      "nombre": "BACGO",
+      "nombre": "Banco Macro S.A. 2029 U$S 8.00% (BACGO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7763,10 +7769,12 @@
           "renta": 3.9778,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "BACHO": {
-      "nombre": "BACHO",
+      "nombre": "Banco Macro S.A. 2031 U$S 8.00% (BACHO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7821,10 +7829,12 @@
           "renta": 4.0,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "BF40O": {
-      "nombre": "BF40O",
+      "nombre": "Banco Bbva Argentina S.A 2027 U$S 5.00% (BF40O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7844,10 +7854,12 @@
           "renta": 2.4795,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF45O": {
-      "nombre": "BF45O",
+      "nombre": "Banco Bbva Argentina S.A 2027 U$S 3.25% (BF45O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7862,7 +7874,9 @@
           "renta": 1.6116,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF46O": {
       "nombre": "BF46O",
@@ -7923,7 +7937,7 @@
       "ajuste": "TASA_VARIABLE"
     },
     "BF49O": {
-      "nombre": "BF49O",
+      "nombre": "Banco Bbva Argentina S.A 2027 U$S 3.25% (BF49O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7938,10 +7952,12 @@
           "renta": 1.6116,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF51O": {
-      "nombre": "BF51O",
+      "nombre": "Banco Bbva Argentina S.A 2028 U$S 4.75% (BF51O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7961,10 +7977,12 @@
           "renta": 1.2493,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BGC5O": {
-      "nombre": "BGC5O",
+      "nombre": "Banco Patagonia 2027 U$S 3.25% (BGC5O)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -7979,7 +7997,9 @@
           "renta": 1.6384,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BNCXO": {
       "nombre": "BNCXO",
@@ -8011,7 +8031,7 @@
       "ajuste": "TASA_VARIABLE"
     },
     "BPCTO": {
-      "nombre": "BPCTO",
+      "nombre": "Banco Supervielle S.A. 2027 U$S 8% (BPCTO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -8036,10 +8056,12 @@
           "renta": 3.9671,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BPCVO": {
-      "nombre": "BPCVO",
+      "nombre": "Banco Supervielle S.A. 2027 U$S 3.25% (BPCVO)",
       "tipo": "Obligación Negociable",
       "moneda": "USD",
       "base_nominales": 100,
@@ -8054,7 +8076,9 @@
           "renta": 1.6116,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     }
   },
   "ignorados": [
