@@ -104,7 +104,8 @@ def obtener_cashflow_docta(token, ticker):
 def obtener_detalle_docta(token, ticker):
     """Consulta el detalle del instrumento (name, sub_asset_class, law)."""
     headers = {"Authorization": f"Bearer {token}"}
-    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}/"
+    # Sin barra final "/" para coincidir con la ruta OpenAPI de Docta
+    url = f"{BASE_URL_DOCTA}/bonds/instruments/{ticker}"
     r = requests.get(url, headers=headers, timeout=20)
     if r.status_code == 200:
         data = r.json().get("data", [])
@@ -114,16 +115,32 @@ def obtener_detalle_docta(token, ticker):
     return None, r.status_code
 
 
-def inferir_moneda_por_nombre(nombre):
-    """Intenta deducir la moneda mirando el nombre completo devuelto por Docta."""
-    if not nombre:
-        return None
-    texto = nombre.upper()
-    if any(k in texto for k in ("DOLLAR LINKED", "DOLLAR_LINKED", "DL ", "D/L", "BADLAR", "TAMAR", "CER", "ARS", "PESOS")):
-        return "ARS"
-    if re.search(r"\b(USD|U\$S|US\$|HD)\b", texto) or "U$S" in texto or "US$" in texto:
-        return "USD"
-    return None
+def inferir_moneda_y_ajuste_por_nombre(nombre):
+    """Intenta deducir moneda y ajuste mirando el nombre completo devuelto por Docta."""
+    texto = (nombre or "").upper()
+
+    ajuste = None
+    if "CER" in texto or "UVA" in texto:
+        ajuste = "CER"
+    elif any(k in texto for k in ("DOLLAR LINKED", "DOLLAR_LINKED", "D/L", " DL ")):
+        ajuste = "DOLLAR_LINKED"
+    elif "BADLAR" in texto or "TAMAR" in texto:
+        ajuste = "TASA_VARIABLE"
+
+    moneda = None
+    if ajuste in ("CER", "DOLLAR_LINKED", "TASA_VARIABLE"):
+        moneda = "ARS"
+    elif any(k in texto for k in ("ARS", "PESOS")):
+        moneda = "ARS"
+    elif re.search(r"\b(USD|U\$S|US\$|HD)\b", texto) or "U$S" in texto or "US$" in texto:
+        moneda = "USD"
+        if not ajuste:
+            ajuste = "FIJO"
+
+    if moneda == "ARS" and not ajuste:
+        ajuste = "FIJO"
+
+    return moneda, ajuste
 
 
 def obtener_ajuste(subclase):
@@ -155,7 +172,7 @@ def clasificar_activo(subclase, tipo_base, nombre=None):
         return "ARS", tipo, False
 
     # Casos ambiguos: SUB_SOBERANO, ON o vacío
-    moneda_nombre = inferir_moneda_por_nombre(nombre)
+    moneda_nombre, _ = inferir_moneda_y_ajuste_por_nombre(nombre)
     if moneda_nombre:
         return moneda_nombre, tipo, False
     return None, tipo, True
@@ -273,6 +290,7 @@ def main():
         )
         tipo_base = tickers_mercado.get(ticker, "Bono")
         moneda, tipo, requiere_detalle = clasificar_activo(subclase, tipo_base)
+        ajuste = obtener_ajuste(subclase_final)
         nombre_final = ticker
         ley = None
 
@@ -290,12 +308,20 @@ def main():
                 ley = detalle.get("law")
                 subclase_final = detalle.get("sub_asset_class") or subclase
                 moneda, tipo, _ = clasificar_activo(subclase_final, tipo_base, nombre_final)
+                ajuste = obtener_ajuste(subclase_final)
+                if not moneda or not ajuste:
+                    mon_nom, aj_nom = inferir_moneda_y_ajuste_por_nombre(nombre_final)
+                    moneda = moneda or mon_nom
+                    ajuste = ajuste or aj_nom
 
         if not moneda:
-            print(f"   [AVISO] No se pudo determinar moneda para {ticker} (subclase='{subclase_final}', nombre='{nombre_final}'). Se asigna ARS para revisar.")
-            moneda = "ARS"
+            print(
+                f"   [OMITIDO] No se pudo determinar moneda para {ticker} "
+                f"(subclase='{subclase_final}', nombre='{nombre_final}'). "
+                f"No se guarda en {ARCHIVO_JSON} para evitar datos erróneos."
+            )
+            continue
 
-        ajuste = obtener_ajuste(subclase_final)
         entry = {
             "nombre": nombre_final,
             "tipo": tipo,
