@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-28",
+  "ultima_actualizacion": "2026-12-29",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -383,73 +383,73 @@
       "fecha_vencimiento": "2033-05-28",
       "base_nominales": 100,
       "pagos": [
-      {
-        "fecha": "2027-05-28",
-        "renta": 4.59,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2027-11-28",
-        "renta": 4.66,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-05-28",
-        "renta": 4.61,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-11-28",
-        "renta": 4.66,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-05-28",
-        "renta": 4.59,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-11-28",
-        "renta": 4.66,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-05-28",
-        "renta": 4.59,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-11-28",
-        "renta": 4.66,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2031-05-28",
-        "renta": 4.59,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2031-11-28",
-        "renta": 4.66,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2032-05-28",
-        "renta": 4.61,
-        "amortizacion": 50.0
-      },
-      {
-        "fecha": "2032-11-28",
-        "renta": 2.33,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2033-05-28",
-        "renta": 2.29,
-        "amortizacion": 50.0
-      }
-    ]
-  },
+        {
+          "fecha": "2027-05-28",
+          "renta": 4.59,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-28",
+          "renta": 4.66,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-28",
+          "renta": 4.61,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-28",
+          "renta": 4.66,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-28",
+          "renta": 4.59,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-28",
+          "renta": 4.66,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-28",
+          "renta": 4.59,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-11-28",
+          "renta": 4.66,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-05-28",
+          "renta": 4.59,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-11-28",
+          "renta": 4.66,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-05-28",
+          "renta": 4.61,
+          "amortizacion": 50.0
+        },
+        {
+          "fecha": "2032-11-28",
+          "renta": 2.33,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-05-28",
+          "renta": 2.29,
+          "amortizacion": 50.0
+        }
+      ]
+    },
     "AE38": {
       "nombre": "Bono Nación Argentina 2038 (Ley Arg)",
       "tipo": "Bono Soberano",
@@ -8184,6 +8184,225 @@
       ],
       "ajuste": "DOLLAR_LINKED",
       "tc_base": 1630.0
+    },
+    "AFCOO": {
+      "nombre": "AFCOO",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-10-26",
+          "renta": 1.7548,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-26",
+          "renta": 1.7452,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-25",
+          "renta": 1.7548,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "AFCQO": {
+      "nombre": "AFCQO",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-12-09",
+          "renta": 1.7548,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-07",
+          "renta": 1.7452,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-06",
+          "renta": 1.7644,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BF44O": {
+      "nombre": "BF44O",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-09",
+          "renta": 2.5205,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-10",
+          "renta": 2.4795,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-08",
+          "renta": 2.5205,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-08",
+          "renta": 2.4932,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BF48O": {
+      "nombre": "BF48O",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-25",
+          "renta": 1.8904,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-26",
+          "renta": 1.8596,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-24",
+          "renta": 1.8904,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BF50O": {
+      "nombre": "BF50O",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-25",
+          "renta": 2.5205,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-26",
+          "renta": 2.4795,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-24",
+          "renta": 2.5205,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-24",
+          "renta": 2.4932,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BY34O": {
+      "nombre": "BY34O",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-03-01",
+          "renta": 2.4795,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-30",
+          "renta": 2.4795,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-28",
+          "renta": 2.5205,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-31",
+          "renta": 2.5342,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BYCHO": {
+      "nombre": "BYCHO",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-04-10",
+          "renta": 3.875,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-10-10",
+          "renta": 3.875,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-04-10",
+          "renta": 3.875,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-13",
+          "renta": 3.9396,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-12",
+          "renta": 3.8535,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-11",
+          "renta": 3.8535,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-10",
+          "renta": 3.8535,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-10",
+          "renta": 3.875,
+          "amortizacion": 100.0
+        }
+      ]
+    },
+    "BYCXO": {
+      "nombre": "BYCXO",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-06-22",
+          "renta": 2.7425,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-30",
+          "renta": 2.8781,
+          "amortizacion": 100.0
+        }
+      ]
     }
   },
   "ignorados": [
