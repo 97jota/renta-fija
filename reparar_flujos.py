@@ -11,13 +11,15 @@ DOCTA_CLIENT_SECRET = os.environ["DOCTA_CLIENT_SECRET"]
 
 PAUSA_SEGUNDOS = 7
 
-# Los 27 bonos ambiguos (SUB_SOBERANO y ON)
+# Bonos ambiguos (SUB_SOBERANO y ON) + los 8 agregados con el endpoint con barra final
 AMBIGUOS = [
     "BDC33", "BDC36", "CO32", "CO35", "ERF25", "ERM33",
     "NDG34", "NDT25", "PMM29", "PUA36", "SFD34", "SJO35",
     "AEC3O", "AERDO", "AFCJO", "AFCKO", "AFCMO", "ARC1O",
     "BACGO", "BACHO", "BF40O", "BF45O", "BF49O", "BF51O",
     "BGC5O", "BPCTO", "BPCVO",
+    "AFCOO", "AFCQO", "BF44O", "BF48O", "BF50O", "BY34O",
+    "BYCHO", "BYCXO",
 ]
 
 
