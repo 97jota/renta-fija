@@ -8186,9 +8186,9 @@
       "tc_base": 1630.0
     },
     "AFCOO": {
-      "nombre": "AFCOO",
+      "nombre": "Banco Comafi S.A. 2027 U$S 3.50% (AFCOO)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8206,12 +8206,14 @@
           "renta": 1.7548,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "AFCQO": {
-      "nombre": "AFCQO",
+      "nombre": "Banco Comafi S.A. 2027 U$S 3.50% (AFCQO)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8229,12 +8231,14 @@
           "renta": 1.7644,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF44O": {
-      "nombre": "BF44O",
+      "nombre": "Banco Bbva Argentina S.A 2028 U$S 5.00% (BF44O)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8257,12 +8261,14 @@
           "renta": 2.4932,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF48O": {
-      "nombre": "BF48O",
+      "nombre": "Banco Bbva Argentina S.A 2028 U$S 3.75% (BF48O)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8280,12 +8286,14 @@
           "renta": 1.8904,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BF50O": {
-      "nombre": "BF50O",
+      "nombre": "Banco Bbva Argentina S.A 2028 U$S 5.00% (BF50O)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8308,12 +8316,14 @@
           "renta": 2.4932,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BY34O": {
-      "nombre": "BY34O",
+      "nombre": "Banco De Galicia Y Buenos Aires S.A.U. 2028 U$S 5.00% (BY34O)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8336,12 +8346,14 @@
           "renta": 2.5342,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     },
     "BYCHO": {
-      "nombre": "BYCHO",
+      "nombre": "Banco De Galicia Y Buenos Aires S.A.U. 2028 U$S 7.75% (BYCHO)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8384,12 +8396,14 @@
           "renta": 3.875,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley N.Y.",
+      "ajuste": "FIJO"
     },
     "BYCXO": {
-      "nombre": "BYCXO",
+      "nombre": "Banco de Galicia y Buenos Aires S.A.U. 2026 U$S 5.50% (BYCXO)",
       "tipo": "Obligación Negociable",
-      "moneda": "ARS",
+      "moneda": "USD",
       "base_nominales": 100,
       "pagos": [
         {
@@ -8402,7 +8416,9 @@
           "renta": 2.8781,
           "amortizacion": 100.0
         }
-      ]
+      ],
+      "ley": "Ley Argentina",
+      "ajuste": "FIJO"
     }
   },
   "ignorados": [
