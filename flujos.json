@@ -6890,6 +6890,101 @@
         }
       ]
     },
+    "IRCPO": {
+      "nombre": "ON IRSA Inversiones y Rep 144A 8% Vto 31/03/2035",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "USD",
+      "fecha_vencimiento": "2035-03-31",
+      "base_nominales": 100,
+      "pagos": [
+      {
+        "fecha": "2027-03-30",
+        "renta": 3.97,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2027-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-03-30",
+        "renta": 3.99,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-03-30",
+        "renta": 3.97,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-03-30",
+        "renta": 3.97,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2031-03-30",
+        "renta": 3.97,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2031-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2032-03-30",
+        "renta": 3.99,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2032-09-30",
+        "renta": 4.03,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2033-03-30",
+        "renta": 3.97,
+        "amortizacion": 33.0
+      },
+      {
+        "fecha": "2033-09-30",
+        "renta": 2.7,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2034-03-30",
+        "renta": 2.66,
+        "amortizacion": 33.0
+      },
+      {
+        "fecha": "2034-09-30",
+        "renta": 1.37,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2035-03-30",
+        "renta": 1.35,
+        "amortizacion": 34.0
+      }
+    ]
+  },
     "BCIUO": {
       "nombre": "BCIUO",
       "tipo": "Obligación Negociable",
@@ -6953,6 +7048,86 @@
       ],
       "ajuste": "CER"
     },
+    "YMCJO": {
+      "nombre": "YPF Step Up 2033",
+      "tipo": "Obligación Negociable",
+      "ley": "NY",
+      "moneda": "USD",
+      "fecha_vencimiento": "2033-09-30",
+      "base_nominales": 100,
+      "pagos": [
+      {
+        "fecha": "2027-03-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2027-09-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-03-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2028-09-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-03-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2029-09-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-03-30",
+        "renta": 3.5,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2030-09-30",
+        "renta": 3.5,
+        "amortizacion": 25.0
+      },
+      {
+        "fecha": "2031-03-30",
+        "renta": 2.62,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2031-09-30",
+        "renta": 2.62,
+        "amortizacion": 25.0
+      },
+      {
+        "fecha": "2032-03-30",
+        "renta": 1.75,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2032-09-30",
+        "renta": 1.75,
+        "amortizacion": 25.0
+      },
+      {
+        "fecha": "2033-03-30",
+        "renta": 0.88,
+        "amortizacion": 0.0
+      },
+      {
+        "fecha": "2033-09-30",
+        "renta": 0.88,
+        "amortizacion": 25.0
+      }
+    ]
+  },
     "TZXM9": {
       "nombre": "TZXM9",
       "tipo": "Bono Soberano",
