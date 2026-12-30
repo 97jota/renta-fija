@@ -6894,7 +6894,7 @@
       "nombre": "ON IRSA Inversiones y Rep 144A 8% Vto 31/03/2035",
       "tipo": "Obligación Negociable",
       "ley": "NY",
-      "moneda": "USD",
+      "moneda": "CCL",
       "fecha_vencimiento": "2035-03-31",
       "base_nominales": 100,
       "pagos": [
@@ -7052,7 +7052,7 @@
       "nombre": "YPF Step Up 2033",
       "tipo": "Obligación Negociable",
       "ley": "NY",
-      "moneda": "USD",
+      "moneda": "CCL",
       "fecha_vencimiento": "2033-09-30",
       "base_nominales": 100,
       "pagos": [
