@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-29",
+  "ultima_actualizacion": "2026-12-30",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -8419,6 +8419,176 @@
       ],
       "ley": "Ley Argentina",
       "ajuste": "FIJO"
+    },
+    "BYZ2O": {
+      "nombre": "Banco De Galicia Y Buenos Aires S.A.U. 2029 U$S 5.50% (BYZ2O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-02-01",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-30",
+          "renta": 2.7274,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-31",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-31",
+          "renta": 2.7425,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-30",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-30",
+          "renta": 2.7274,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "CAC5O": {
+      "nombre": "Capex S.A. 2028 U$S 9.25% (CAC5O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2024-02-26",
+          "renta": 4.6507,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-08-26",
+          "renta": 4.625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-02-25",
+          "renta": 4.5993,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2025-08-25",
+          "renta": 4.0469,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2026-02-25",
+          "renta": 3.4688,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2026-08-25",
+          "renta": 2.8906,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2027-02-25",
+          "renta": 2.3125,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2027-08-25",
+          "renta": 1.7344,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2028-02-25",
+          "renta": 1.1562,
+          "amortizacion": 12.5
+        },
+        {
+          "fecha": "2028-08-25",
+          "renta": 0.5781,
+          "amortizacion": 12.5
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "CACBO": {
+      "nombre": "Capex S.A. 2028 U$S 7.75% (CACBO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-09-17",
+          "renta": 1.9534,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-12-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-03-17",
+          "renta": 1.911,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-06-18",
+          "renta": 1.9747,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-09-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-17",
+          "renta": 1.911,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-18",
+          "renta": 1.9747,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-17",
+          "renta": 1.9322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-06-16",
+          "renta": 1.9322,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
     }
   },
   "ignorados": [
