@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-30",
+  "ultima_actualizacion": "2026-12-31",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -6898,93 +6898,93 @@
       "fecha_vencimiento": "2035-03-31",
       "base_nominales": 100,
       "pagos": [
-      {
-        "fecha": "2027-03-30",
-        "renta": 3.97,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2027-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-03-30",
-        "renta": 3.99,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-03-30",
-        "renta": 3.97,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-03-30",
-        "renta": 3.97,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2031-03-30",
-        "renta": 3.97,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2031-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2032-03-30",
-        "renta": 3.99,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2032-09-30",
-        "renta": 4.03,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2033-03-30",
-        "renta": 3.97,
-        "amortizacion": 33.0
-      },
-      {
-        "fecha": "2033-09-30",
-        "renta": 2.7,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2034-03-30",
-        "renta": 2.66,
-        "amortizacion": 33.0
-      },
-      {
-        "fecha": "2034-09-30",
-        "renta": 1.37,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2035-03-30",
-        "renta": 1.35,
-        "amortizacion": 34.0
-      }
-    ]
-  },
+        {
+          "fecha": "2027-03-30",
+          "renta": 3.97,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-30",
+          "renta": 3.99,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-30",
+          "renta": 3.97,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-03-30",
+          "renta": 3.97,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-03-30",
+          "renta": 3.97,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-03-30",
+          "renta": 3.99,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-09-30",
+          "renta": 4.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-03-30",
+          "renta": 3.97,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2033-09-30",
+          "renta": 2.7,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-03-30",
+          "renta": 2.66,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2034-09-30",
+          "renta": 1.37,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-03-30",
+          "renta": 1.35,
+          "amortizacion": 34.0
+        }
+      ]
+    },
     "BCIUO": {
       "nombre": "BCIUO",
       "tipo": "Obligación Negociable",
@@ -7056,78 +7056,78 @@
       "fecha_vencimiento": "2033-09-30",
       "base_nominales": 100,
       "pagos": [
-      {
-        "fecha": "2027-03-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2027-09-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-03-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2028-09-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-03-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2029-09-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-03-30",
-        "renta": 3.5,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2030-09-30",
-        "renta": 3.5,
-        "amortizacion": 25.0
-      },
-      {
-        "fecha": "2031-03-30",
-        "renta": 2.62,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2031-09-30",
-        "renta": 2.62,
-        "amortizacion": 25.0
-      },
-      {
-        "fecha": "2032-03-30",
-        "renta": 1.75,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2032-09-30",
-        "renta": 1.75,
-        "amortizacion": 25.0
-      },
-      {
-        "fecha": "2033-03-30",
-        "renta": 0.88,
-        "amortizacion": 0.0
-      },
-      {
-        "fecha": "2033-09-30",
-        "renta": 0.88,
-        "amortizacion": 25.0
-      }
-    ]
-  },
+        {
+          "fecha": "2027-03-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-09-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-09-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-03-30",
+          "renta": 3.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-09-30",
+          "renta": 3.5,
+          "amortizacion": 25.0
+        },
+        {
+          "fecha": "2031-03-30",
+          "renta": 2.62,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-09-30",
+          "renta": 2.62,
+          "amortizacion": 25.0
+        },
+        {
+          "fecha": "2032-03-30",
+          "renta": 1.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-09-30",
+          "renta": 1.75,
+          "amortizacion": 25.0
+        },
+        {
+          "fecha": "2033-03-30",
+          "renta": 0.88,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-09-30",
+          "renta": 0.88,
+          "amortizacion": 25.0
+        }
+      ]
+    },
     "TZXM9": {
       "nombre": "TZXM9",
       "tipo": "Bono Soberano",
@@ -8764,21 +8764,249 @@
       ],
       "ajuste": "FIJO",
       "ley": "Ley Argentina"
+    },
+    "BU2M7": {
+      "nombre": "BU2M7",
+      "tipo": "Bono Provincial",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-24",
+          "renta": 4.9284,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-21",
+          "renta": 5.03,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-03-29",
+          "renta": 5.6009,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "TASA_VARIABLE"
+    },
+    "AFCPO": {
+      "nombre": "Banco Comafi S.A. 2028 U$S 5.25% (AFCPO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-12-09",
+          "renta": 2.6322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-07",
+          "renta": 2.6178,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-06",
+          "renta": 2.6322,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-06-05",
+          "renta": 2.6322,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "CACDO": {
+      "nombre": "Capex S.A. 2029 U$S 8.25% (CACDO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-06-04",
+          "renta": 4.1137,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "renta": 4.1363,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-04",
+          "renta": 4.1137,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-06",
+          "renta": 4.1815,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-06-05",
+          "renta": 4.1137,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-12-04",
+          "renta": 4.1137,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-06-04",
+          "renta": 4.1137,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "CACEO": {
+      "nombre": "Capex S.A. 2030 U$S 8.00% (CACEO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-05-18",
+          "renta": 3.9671,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-18",
+          "renta": 4.0329,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-18",
+          "renta": 3.989,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-20",
+          "renta": 4.0329,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-18",
+          "renta": 3.9671,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-19",
+          "renta": 4.0329,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-20",
+          "renta": 3.9671,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-11-18",
+          "renta": 4.0329,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "CFSAO": {
+      "nombre": "CFSAO",
+      "tipo": "Obligación Negociable",
+      "moneda": "ARS",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-18",
+          "renta": 8.3546,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-02-18",
+          "renta": 8.4928,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-18",
+          "renta": 8.2935,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "TASA_VARIABLE"
+    },
+    "CIC8O": {
+      "nombre": "Cnh Industrial Capital Argentina S.A. 2028 U$S 7.50% (CIC8O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-05-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-11-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-05-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-11-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-12",
+          "renta": 3.75,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-13",
+          "renta": 3.7708,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
     }
   },
   "ignorados": [
     "BBA27",
     "BC37E",
     "BLE27",
+    "BU3M7",
+    "BUA27",
     "CARP",
+    "CBK1O",
     "CO28",
     "D30N7",
     "GUY28",
+    "ISG29",
     "LK01Q",
     "PAY0",
     "TVPA",
     "TVPE",
     "TVPP",
-    "TVPY"
+    "TVPY",
+    "TY27P"
   ]
 }
