@@ -70,7 +70,7 @@ def obtener_token_docta():
 
 
 def descubrir_tickers_data912():
-    """Consulta Data912 (gratis y sin límite) para detectar tickers activos."""
+    """Consulta Data912 (gratis y sin límite) para detectar tickers activos y sus operaciones (q_op)."""
     endpoints = [
         ("https://data912.com/live/arg_bonds", "Bono Soberano"),
         ("https://data912.com/live/arg_notes", "Letra"),
@@ -84,7 +84,8 @@ def descubrir_tickers_data912():
                 for item in r.json():
                     sym = item.get("symbol", "").strip().upper()
                     if sym and not sym.endswith(("D", "C")):
-                        encontrados[sym] = tipo
+                        q_op = float(item.get("q_op") or 0)
+                        encontrados[sym] = {"tipo": tipo, "q_op": q_op}
         except Exception as e:
             print(f"Error consultando {url}: {e}")
     return encontrados
@@ -194,6 +195,9 @@ def main():
         t for t in tickers_mercado
         if t not in bonos_actuales and t not in ignorados_set
     ]
+    # Ordenar de mayor a menor según cantidad de operaciones (q_op)
+    faltantes.sort(key=lambda t: tickers_mercado[t]["q_op"], reverse=True)
+
     print(f"   Tickers actuales en JSON: {len(bonos_actuales)}")
     print(f"   Tickers ignorados (404 previos): {len(ignorados)}")
     print(f"   Tickers nuevos detectados: {len(faltantes)}")
@@ -226,7 +230,8 @@ def main():
         if requests_usadas > 0:
             time.sleep(PAUSA_SEGUNDOS)
 
-        print(f"Consultando cashflow de {ticker} ({requests_usadas + 1}/{MAX_REQUESTS_DIARIAS})...")
+        q_op = int(tickers_mercado[ticker]["q_op"])
+        print(f"Consultando cashflow de {ticker} (q_op={q_op}) ({requests_usadas + 1}/{MAX_REQUESTS_DIARIAS})...")
         cf, status = obtener_cashflow_docta(token, ticker)
         requests_usadas += 1
 
@@ -288,7 +293,7 @@ def main():
             if isinstance(raw_base, (int, float)) and float(raw_base).is_integer()
             else (raw_base or 100)
         )
-        tipo_base = tickers_mercado.get(ticker, "Bono")
+        tipo_base = tickers_mercado.get(ticker, {}).get("tipo", "Bono")
         moneda, tipo, requiere_detalle = clasificar_activo(subclase, tipo_base)
         ajuste = obtener_ajuste(subclase_final)
         nombre_final = ticker
