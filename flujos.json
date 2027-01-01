@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-31",
+  "ultima_actualizacion": "2027-01-01",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -8982,6 +8982,556 @@
         {
           "fecha": "2028-11-13",
           "renta": 3.7708,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "YM34O": {
+      "nombre": "YPF S.A. 2034 U$S 8.25% (YM34O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-07-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-01-19",
+          "renta": 4.1708,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-07-17",
+          "renta": 4.0792,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-18",
+          "renta": 4.1479,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-19",
+          "renta": 4.1479,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-17",
+          "renta": 4.0792,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-01-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-07-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-01-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-07-17",
+          "renta": 4.125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-01-19",
+          "renta": 4.1708,
+          "amortizacion": 30.0
+        },
+        {
+          "fecha": "2032-07-19",
+          "renta": 2.8875,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-01-17",
+          "renta": 2.8554,
+          "amortizacion": 30.0
+        },
+        {
+          "fecha": "2033-07-18",
+          "renta": 1.6592,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-01-17",
+          "renta": 1.6408,
+          "amortizacion": 40.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "VSCXO": {
+      "nombre": "Vista Energy Argentina S.A.U. 2038 U$S 7.88% (VSCXO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-10",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-09",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-04-09",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-04-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-04-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-04-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-04-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-10-10",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-04-10",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-10-09",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-04-09",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-10-08",
+          "renta": 3.9375,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2036-04-08",
+          "renta": 3.9375,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2036-10-08",
+          "renta": 2.6381,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2037-04-08",
+          "renta": 2.6381,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2037-10-08",
+          "renta": 1.3387,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2038-04-08",
+          "renta": 1.3387,
+          "amortizacion": 34.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "YMCIO": {
+      "nombre": "YPF S.A. 2029 U$S 9.00% (YMCIO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2021-06-30",
+          "renta": 0.9583,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2021-12-30",
+          "renta": 1.25,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-06-30",
+          "renta": 1.25,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2022-12-30",
+          "renta": 1.25,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2023-06-30",
+          "renta": 4.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-01-02",
+          "renta": 4.55,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-07-01",
+          "renta": 4.475,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2024-12-30",
+          "renta": 4.475,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-06-30",
+          "renta": 4.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-12-30",
+          "renta": 4.5,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-06-30",
+          "renta": 4.5,
+          "amortizacion": 14.29
+        },
+        {
+          "fecha": "2026-12-30",
+          "renta": 3.857,
+          "amortizacion": 14.28
+        },
+        {
+          "fecha": "2027-06-30",
+          "renta": 3.2144,
+          "amortizacion": 14.29
+        },
+        {
+          "fecha": "2027-12-30",
+          "renta": 2.5713,
+          "amortizacion": 14.28
+        },
+        {
+          "fecha": "2028-06-30",
+          "renta": 1.9287,
+          "amortizacion": 14.29
+        },
+        {
+          "fecha": "2029-01-02",
+          "renta": 1.2999,
+          "amortizacion": 14.28
+        },
+        {
+          "fecha": "2029-07-02",
+          "renta": 0.643,
+          "amortizacion": 14.29
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "VSCRO": {
+      "nombre": "Vista Energy Argentina S.A.U. 2031 U$S 7.65% (VSCRO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-04-10",
+          "renta": 3.8145,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-10-10",
+          "renta": 3.8355,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-04-10",
+          "renta": 3.8145,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-13",
+          "renta": 3.8984,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-12",
+          "renta": 3.7936,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-11",
+          "renta": 3.8145,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-10",
+          "renta": 3.8145,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-10",
+          "renta": 3.8355,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-04-10",
+          "renta": 3.8145,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-10-10",
+          "renta": 3.8355,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2030-04-10",
+          "renta": 2.5557,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-10-10",
+          "renta": 2.5698,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2031-04-10",
+          "renta": 1.2969,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-10-10",
+          "renta": 1.3041,
+          "amortizacion": 34.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "YM43O": {
+      "nombre": "YPF S.A. 2030 U$S 5.50% (YM43O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-01-14",
+          "renta": 4.1438,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-14",
+          "renta": 2.7274,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-14",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-14",
+          "renta": 2.7425,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-15",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-16",
+          "renta": 2.7274,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-01-14",
+          "renta": 2.7726,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-04-12",
+          "renta": 1.3562,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "YM42O": {
+      "nombre": "YPF S.A. 2029 U$S 7.00% (YM42O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-06-02",
+          "renta": 3.4904,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-12-02",
+          "renta": 3.5096,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-06-02",
+          "renta": 3.4904,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-02",
+          "renta": 3.5096,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-06-02",
+          "renta": 3.5096,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-12-04",
+          "renta": 3.5479,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-02",
+          "renta": 1.6877,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "DNC5O": {
+      "nombre": "Empresa Distribuidora Y Comercializadora Norte S.A. 2029 U$S 9.50% (DNC5O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-02-05",
+          "renta": 4.789,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2025-08-05",
+          "renta": 4.711,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-02-05",
+          "renta": 4.789,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-08-05",
+          "renta": 4.711,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-02-05",
+          "renta": 4.789,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-08-05",
+          "renta": 4.711,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-02-07",
+          "renta": 4.789,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-08-07",
+          "renta": 4.737,
           "amortizacion": 100.0
         }
       ],
