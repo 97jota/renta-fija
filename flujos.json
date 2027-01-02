@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-01",
+  "ultima_actualizacion": "2027-01-02",
   "bonos": {
     "AL29": {
       "nombre": "Bono Nación Argentina 2029 (Ley Arg)",
@@ -9532,6 +9532,531 @@
         {
           "fecha": "2028-08-07",
           "renta": 4.737,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "TLCWO": {
+      "nombre": "Telecom Argentina S.A 2030 U$S 6.25% (TLCWO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-30",
+          "renta": 3.1507,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-31",
+          "renta": 3.0993,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-29",
+          "renta": 3.1507,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-29",
+          "renta": 3.1164,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-29",
+          "renta": 3.1507,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-29",
+          "renta": 3.0993,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-29",
+          "renta": 3.1507,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-29",
+          "renta": 3.0993,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "TTCAO": {
+      "nombre": "Tecpetrol S.A. 2033 U$S 7.63% (TTCAO)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-07-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-01-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-07-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-24",
+          "renta": 3.8549,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-24",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-22",
+          "renta": 3.7701,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-23",
+          "renta": 3.8337,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-01-22",
+          "renta": 3.7913,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-07-22",
+          "renta": 3.8125,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-01-22",
+          "renta": 3.8125,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2031-07-22",
+          "renta": 2.5544,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-01-22",
+          "renta": 2.5544,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2032-07-22",
+          "renta": 1.2962,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-01-24",
+          "renta": 1.3107,
+          "amortizacion": 34.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "YM39O": {
+      "nombre": "YPF S.A. 2030 U$S 8.75% (YM39O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-01-22",
+          "renta": 4.411,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-07-22",
+          "renta": 4.339,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-01-22",
+          "renta": 4.411,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-07-22",
+          "renta": 4.339,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-01-24",
+          "renta": 4.4589,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-07-24",
+          "renta": 4.363,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-01-22",
+          "renta": 4.363,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-07-23",
+          "renta": 4.363,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-01-22",
+          "renta": 4.387,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-07-22",
+          "renta": 4.339,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "MCC3O": {
+      "nombre": "Pecom Servicios Energã­A S.A.U. 2030 U$S 7.50% (MCC3O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2026-11-11",
+          "renta": 3.7808,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-05-11",
+          "renta": 3.7192,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-11-11",
+          "renta": 3.7808,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-05-11",
+          "renta": 3.7397,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-11-13",
+          "renta": 3.7808,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-05-11",
+          "renta": 3.7192,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-11-12",
+          "renta": 3.7808,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-05-13",
+          "renta": 3.7192,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley Argentina"
+    },
+    "YM44O": {
+      "nombre": "YPF S.A. 2035 U$S 7.55% (YM44O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-06-18",
+          "renta": 5.6625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-12-20",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-06-19",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-12-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-06-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-12-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-06-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-12-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-06-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-12-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-06-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-12-20",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-06-20",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-12-19",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-06-19",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-12-18",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-06-18",
+          "renta": 3.775,
+          "amortizacion": 100.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "PLC7O": {
+      "nombre": "Pluspetrol S.A. 2037 U$S 7.55% (PLC7O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2027-03-30",
+          "renta": 5.6625,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-09-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-02",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-10-01",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-04-01",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-09-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-03-31",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2031-09-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2032-09-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2033-09-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2034-10-02",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-03-30",
+          "renta": 3.775,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2035-10-01",
+          "renta": 3.775,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2036-03-31",
+          "renta": 2.5292,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2036-09-30",
+          "renta": 2.5292,
+          "amortizacion": 33.0
+        },
+        {
+          "fecha": "2037-03-30",
+          "renta": 1.2835,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2037-09-30",
+          "renta": 1.2835,
+          "amortizacion": 34.0
+        }
+      ],
+      "ajuste": "FIJO",
+      "ley": "Ley N.Y."
+    },
+    "PLC2O": {
+      "nombre": "Pluspetrol S.A. 2030 U$S 7.50% (PLC2O)",
+      "tipo": "Obligación Negociable",
+      "moneda": "USD",
+      "base_nominales": 100,
+      "pagos": [
+        {
+          "fecha": "2025-10-27",
+          "renta": 5.6096,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-04-27",
+          "renta": 3.7397,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2026-10-27",
+          "renta": 3.7603,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-04-27",
+          "renta": 3.7397,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2027-10-27",
+          "renta": 3.7603,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-04-27",
+          "renta": 3.7603,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2028-10-27",
+          "renta": 3.7603,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-04-27",
+          "renta": 3.7397,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2029-10-29",
+          "renta": 3.8014,
+          "amortizacion": 0.0
+        },
+        {
+          "fecha": "2030-01-28",
+          "renta": 1.8699,
           "amortizacion": 100.0
         }
       ],
